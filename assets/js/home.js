@@ -38,19 +38,35 @@
       label: el.querySelector('.orbit__label'),
     }));
 
+    // Labels are positioned by a CSS transform (transitioned in components.css)
+    // so a side flip slides across the dot instead of teleporting.
+    nodes.forEach((n) => {
+      n.label.setAttribute('x', '0');
+      n.label.setAttribute('text-anchor', 'start');
+    });
+    const GAP = 16, HYST = 12;                              // label gap, flip hysteresis (user units)
+    const setLabelSide = (n, flip) => {
+      n.flipped = flip;
+      const w = n.label.getComputedTextLength() || 0;
+      n.label.style.transform = `translateX(${flip ? -(GAP + w) : GAP}px)`;
+    };
+
     const place = (n) => {
       const x0 = n.rx * Math.cos(n.t), y0 = n.ry * Math.sin(n.t);
       const x = CX + x0 * cosP - y0 * sinP;
       const y = CY + x0 * sinP + y0 * cosP;
-      n.el.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
-      const layer = Math.sin(n.t) > 0 ? front : back;
+      n.el.setAttribute('transform', `translate(${x.toFixed(2)} ${y.toFixed(2)})`);
+      // Depth: sin(t) runs -1 (far side) .. 1 (near side). Opacity follows it
+      // continuously; the layer swap (z-order against the core) happens at
+      // sin(t) = 0, the orbit's far left/right ends, well clear of the core.
+      const depth = Math.sin(n.t);
+      n.el.style.opacity = (0.5 + 0.5 * Math.min(1, Math.max(0, (depth + 1) / 2 * 1.25))).toFixed(3);
+      const layer = depth > 0 ? front : back;
       if (n.el.parentNode !== layer) layer.appendChild(n.el);
-      const flip = x > FLIP_X;
-      if (flip !== n.flipped) {
-        n.flipped = flip;
-        n.label.setAttribute('x', flip ? '-16' : '16');
-        n.label.setAttribute('text-anchor', flip ? 'end' : 'start');
-      }
+      // Flip the label to the left near the right edge, with hysteresis so a
+      // node lingering around FLIP_X (Turnkey's orbit peaks there) can't flicker.
+      const flip = n.flipped ? x > FLIP_X - HYST : x > FLIP_X + HYST;
+      if (flip !== n.flipped) setLabelSide(n, flip);
     };
 
     /* Tabs */
@@ -82,10 +98,20 @@
     nodes.forEach((n) => n.el.addEventListener('click', () => select(keys.indexOf(n.key))));
     select(Math.max(0, tabs.findIndex((t) => t.getAttribute('aria-selected') === 'true')));
 
+    // Initial placement (also the static state under reduced motion), then
+    // enable the label slide transition so it never animates on load.
+    nodes.forEach(place);
+    requestAnimationFrame(() => orbit.classList.add('is-ready'));
+    // Flipped labels are offset by their width: re-measure once the web font is in.
+    document.fonts?.ready.then(() => nodes.forEach((n) => { if (n.flipped) setLabelSide(n, true); }));
+
     /* Motion: only while visible, not hovered/focused, motion allowed */
+    // Timing uses rAF timestamps only. A resume starts with last = 0, so the
+    // first frame advances by 0 (never a negative step from mixing clocks),
+    // and a long stall advances at most 0.1s, so nodes never skip ahead.
     let visible = false, held = false, raf = 0, last = 0;
     const frame = (now) => {
-      const dt = Math.min(0.1, (now - last) / 1000);
+      const dt = last ? Math.min(0.1, Math.max(0, (now - last) / 1000)) : 0;
       last = now;
       nodes.forEach((n) => {
         n.t = (n.t + (dt * 2 * Math.PI) / PERIOD[n.key]) % (2 * Math.PI);
@@ -95,7 +121,7 @@
     };
     const update = () => {
       const run = visible && !held && !reduce.matches && !document.hidden;
-      if (run && !raf) { last = performance.now(); raf = requestAnimationFrame(frame); }
+      if (run && !raf) { last = 0; raf = requestAnimationFrame(frame); }
       if (!run && raf) { cancelAnimationFrame(raf); raf = 0; }
     };
     orbit.addEventListener('pointerenter', () => { held = true; update(); });

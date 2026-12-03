@@ -268,7 +268,8 @@ Rules:
 | Licence held (jurisdiction, number) | White Label, About, footer | Yes, before launch |
 | Real provider list (+ logo permission) | Games | No |
 | Back-office screenshots | Hero, Platform | No (we mock) |
-| Contact: Telegram, WhatsApp, email, address | Contact, footer | Yes, before launch |
+| Contact: Telegram, WhatsApp, address | Contact, footer | Yes, before launch |
+| Legal entity, registration no., email | Legal pages, About, footer | Done 2026-12-03: STAR GAMING TECHNOLOGY SDN. BHD., 201401012248 (1088328-A), info@stargamingtech.com (also used for privacy, security and compliance contacts until role addresses are given) |
 | Form destination | Contact | Yes, before launch |
 | Domain | Deploy | Before launch |
 

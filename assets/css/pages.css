@@ -805,3 +805,19 @@
     :is(.cmp, .pillars) tbody tr { padding-left: var(--space-4); }
   }
 }
+
+/* ==========================================================================
+   SHARED-EDGE ALIGNMENT & SAME-PLANE RHYTHM
+   ========================================================================== */
+@layer pages {
+  /* An aside above a 9 / span 4 rail starts on the same column line, so the
+     copy and the panel below share one left edge (Compare picker, Contact). */
+  @media (min-width: 900px) {
+    #picker .section-head__aside { grid-column: 9 / span 4; }
+    .page-hero:has(+ .contact) .page-hero__lead { grid-column: 9 / span 4; }
+  }
+
+  /* About: Story, Milestones and Team sit on the same background, so two
+     full paddings back to back read as an empty band. Keep one. */
+  .ab-story, .ab-tl { padding-bottom: 0; }
+}

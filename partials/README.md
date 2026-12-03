@@ -51,5 +51,5 @@ between markers in a page; it is overwritten on the next sync.
 
 ## Placeholders
 
-`[[TELEGRAM_HANDLE]]`, `[[WHATSAPP_NUMBER]]`, `[[EMAIL]]`, `[[LINKEDIN_SLUG]]` are
+`[[TELEGRAM_HANDLE]]`, `[[WHATSAPP_NUMBER]]`, `[[LINKEDIN_SLUG]]` are
 client content slots (PLAN.md §7). Replace them here, then sync.

@@ -135,7 +135,7 @@
     } catch {
       showAlert(
         'Your request didn\'t go through',
-        'Nothing you typed is lost. Try again, or reach us directly on <a href="https://t.me/[[TELEGRAM_HANDLE]]">Telegram</a> or <a href="mailto:[[EMAIL]]">email</a>.',
+        'Nothing you typed is lost. Try again, or reach us directly on <a href="https://t.me/[[TELEGRAM_HANDLE]]">Telegram</a> or <a href="mailto:info@stargamingtech.com">email</a>.',
       );
     } finally {
       setLoading(false);
