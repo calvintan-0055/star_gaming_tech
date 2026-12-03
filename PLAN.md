@@ -95,7 +95,7 @@ Bottom row: logo, short tagline, Telegram / WhatsApp / email / LinkedIn, `© 202
 |---|---|---|---|
 | 1 | **Hero** | Eyebrow: `White Label · Turnkey · Game API`. H1 (draft): "Launch your iGaming brand on a platform we built ourselves." Sub: 1–2 lines. CTAs: Book a demo / See the platform. Right side: animated back-office mock. | `hero`, `dash-mock` |
 | 2 | **Trust bar** | 4 stats: `100% in-house` · `[[PROVIDER_COUNT]]+ providers` · `[[GAME_COUNT]]+ games` · `[[UPTIME]] uptime`. Count-up on scroll. | `stat-strip` |
-| 3 | **Three models** | 3 cards: White Label / Turnkey / Game API. Each: who it's for, time to launch, licence needed?, pricing type, link. | `model-card` ×3 |
+| 3 | **Three models** | 3 cards: White Label / Turnkey / Game API. Each: who it's for, time to launch, licence needed?, link. | `model-card` ×3 |
 | 4 | **Model picker** | "Not sure which fits?" 3 questions → recommended model + why. | `model-quiz` |
 | 5 | **Platform layers** | 5 layers as a stacked diagram (hover/tap shows detail) linking to each platform page. | `layer-stack` |
 | 6 | **Game content** | Category chips (Live Casino, Slots, Sports, Lottery, Fishing, Esports, Card) + scrolling provider logo marquee. Link to Games. | `chip-row`, `logo-marquee` |
@@ -111,19 +111,19 @@ Bottom row: logo, short tagline, Telegram / WhatsApp / email / LinkedIn, `© 202
 
 ### 4.1 Solution page (White Label / Turnkey / Game API)
 
-1. Hero: model name, one-line pitch, 3 key facts (launch time, licence, pricing type), CTA
+1. Hero: model name, one-line pitch, 2 key facts (launch time, licence), CTA
 2. Who it's for (3 personas)
 3. What's included (checklist grid, 8–12 items)
 4. What you control vs what we handle (two-column split)
 5. Launch timeline bar (weeks)
-6. Pricing model explained (no numbers; "revenue share", "setup + monthly")
+6. ~~Pricing model explained~~ removed 2026-12-03: pricing is discussed on calls only
 7. Related platform layers (3 cards)
 8. Model-specific FAQ (4–5)
 9. CTA band
 
 ### 4.2 Compare page
 
-- Sticky-header comparison table: licence, time to launch, branding, data ownership, customisation, payments, support, pricing
+- Sticky-header comparison table: licence, time to launch, branding, data ownership, customisation, payments, support (no pricing row)
 - Model picker (same component as Home)
 - CTA band
 
