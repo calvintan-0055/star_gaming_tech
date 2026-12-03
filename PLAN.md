@@ -174,16 +174,18 @@ We also design the logo: wordmark "STAR GAMING TECH" + a simple star/orbit mark 
 | Token | Use | Draft |
 |---|---|---|
 | `--bg` | Page background | `#070B1A` deep navy |
-| `--bg-2` | Raised sections | `#0D1228` |
-| `--surface` | Framed objects | `#141B34` |
-| `--surface-hover` | Hover / selected fill | `#1B2341` |
+| `--bg-2` | Raised sections | `#0D142E` |
+| `--surface` | Framed objects, panels | `#151E42` |
+| `--surface-hover` | Hover / selected fill | `#1B2650` |
 | `--line` | Hairlines | `rgba(200,212,255,.09)` |
 | `--line-strong` | Framed objects, inputs | `rgba(200,212,255,.16)` |
-| `--text` | Body text | `#E7EAF6` |
-| `--text-2` | Muted | `#9AA3C7` |
-| `--accent` | CTAs, highlights | `#FFC83D` star gold |
-| `--accent-2` | Links, charts | `#5B8CFF` |
-| `--ok` / `--warn` / `--err` | States | green / amber / red |
+| `--text-strong` | Headings, key metrics | `#FFFFFF` |
+| `--text` | Body text | `#E8ECF8` |
+| `--text-2` | Muted | `#A9B4D6` |
+| `--accent` | Primary CTAs, active tabs/layers, callout borders | `#FFC83D` star gold |
+| `--accent-2` | Links, secondary highlights, data bars, connectors | `#5B8CFF` electric blue |
+| `--ok` | Live status, uptime, "Included" | `#34D399` emerald |
+| `--warn` / `--err` | States | amber / red |
 
 Dark theme only for v1. Keep contrast ≥ 4.5:1 for body text.
 
@@ -191,6 +193,10 @@ Updated 2026-12-03 (polish pass 1): the navy ladder `--bg` → `--bg-2` → `--s
 steps evenly in OKLCH lightness (.155 / .192 / .229 / .266) at the same hue, with chroma held low so
 raised surfaces read as lighter navy, not purple-blue. Hairlines are a cool white tint instead of pure white.
 A 2% SVG grain sits over the page for tactile depth.
+
+Updated 2026-12-03 (pass 3): brighter text (headings and metrics in white), wider surface steps so
+alternating sections separate, emerald status colour, and controlled lighting per CLAUDE.md §3:
+1px specular top edges, gold/blue hover glows, and one tight spotlight per centerpiece visual.
 
 ### Type
 

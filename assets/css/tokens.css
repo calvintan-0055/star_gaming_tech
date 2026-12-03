@@ -45,22 +45,23 @@
     interpolate-size: allow-keywords;
 
     /* ---- Colour: PLAN.md §5 (exact) ---------------------------------- */
-    /* Navy ladder: even OKLCH lightness steps (.155 / .192 / .229 / .266) on one
-       hue (~271°), chroma held low so raised planes read as lighter navy, never
-       purple-blue. Contrast of --text / --text-2 on each step noted inline. */
-    --bg: #070B1A;                 /* L .155 · page background, deep navy · text 16.3 / text-2 7.9 */
-    --bg-2: #0D1228;               /* L .192 · raised sections            · text 15.4 / text-2 7.4 */
-    --surface: #141B34;            /* L .229 · framed objects             · text 14.2 / text-2 6.8 */
-    --surface-hover: #1B2341;      /* L .266 · hover / selected fill      · text 12.8 / text-2 6.2 */
+    /* Navy ladder (Pass 3): each step is ~1.1x the luminance of the one below,
+       wide enough that alternating sections read as separate planes.
+       Contrast of --text / --text-2 / --accent-2 on each step noted inline. */
+    --bg: #070B1A;                 /* page background, deep navy  · text 16.6 / text-2 9.5 / blue 6.2 */
+    --bg-2: #0D142E;               /* raised sections             · text 15.4 / text-2 8.8 / blue 5.7 */
+    --surface: #151E42;            /* framed objects, panels      · text 13.7 / text-2 7.9 / blue 5.1 */
+    --surface-hover: #1B2650;      /* hover / selected fill       · text 12.4 / text-2 7.1 / blue 4.6 */
     /* Hairlines: a cool white (200 212 255) rather than pure white, so 1px rules
        sit in the navy instead of greying it. Effective contrast vs --bg in brackets. */
     --line: rgba(200, 212, 255, .09);          /* structural rules (1.17:1) */
     --line-strong: rgba(200, 212, 255, .16);   /* framed objects, inputs, table heads (1.40:1) */
-    --text: #E7EAF6;               /* body text */
-    --text-2: #9AA3C7;             /* muted */
-    --accent: #FFC83D;             /* star gold: CTAs, active states, 1px line art */
-    --accent-2: #5B8CFF;           /* links, charts, 6.2:1 on --bg, 4.9:1 on --surface-hover */
-    --ok: #34D399;
+    --text-strong: #FFFFFF;        /* headings and key metrics */
+    --text: #E8ECF8;               /* body text */
+    --text-2: #A9B4D6;             /* muted: >= 7.1:1 on every step */
+    --accent: #FFC83D;             /* star gold: primary CTAs, active tabs/layers, callout borders, 1px line art */
+    --accent-2: #5B8CFF;           /* electric blue: links, secondary highlights, data bars, connectors */
+    --ok: #34D399;                 /* emerald: live status, uptime, "Included" */
     --warn: #F59E0B;
     --err: #F87171;
 
@@ -77,6 +78,23 @@
     --accent-hover: #FFD466;
     --accent-2-hover: #82A8FF;
     --telegram: #2AABEE;           /* icon tint only, never a text colour */
+    --ok-line: rgba(52, 211, 153, .38);         /* emerald hairline (badges) */
+    --accent-line: rgba(255, 200, 61, .55);     /* gold hover hairline */
+    --accent-2-line: rgba(91, 140, 255, .60);   /* blue hover hairline, connectors */
+
+    /* ---- Lighting (CLAUDE.md §3: controlled, never page-wide) -------- */
+    /* Specular: a 1px top-edge highlight on framed objects. */
+    --specular: inset 0 1px 0 rgba(255, 255, 255, .12);
+    /* Hover glows: tight, interactive components only. */
+    --glow-accent: 0 0 24px rgba(255, 200, 61, .22);
+    --glow-accent-2: 0 0 20px rgba(91, 140, 255, .18);
+    /* Focal spotlights: one small radial behind a centerpiece visual,
+       fully transparent well inside its box. */
+    --spot-accent: radial-gradient(closest-side, rgba(255, 200, 61, .14), rgba(255, 200, 61, .05) 55%, transparent);
+    --spot-accent-2: radial-gradient(closest-side, rgba(91, 140, 255, .16), rgba(91, 140, 255, .05) 55%, transparent);
+    /* Halo variant for opaque framed visuals (dash-mock): the frame hides the
+       centre, so the light holds further out and shows as a rim around it. */
+    --spot-halo-2: radial-gradient(closest-side, rgba(91, 140, 255, .16), rgba(91, 140, 255, .11) 72%, transparent);
 
     /* ---- Type -------------------------------------------------------- */
     --font-display: "Sora", ui-sans-serif, system-ui, "Segoe UI", sans-serif;

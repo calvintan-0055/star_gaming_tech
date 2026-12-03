@@ -15,7 +15,8 @@
 - **Image Selection:** Never draw scenic backgrounds, planets, or landscapes using SVG or Canvas. Use real photographic assets from assets/img/ with a subtle dark gradient overlay for text legibility.
 
 ## 3. Hard Bans (No "AI-Slop")
-- **No** ambient radial glow blobs or colored blur meshes behind hero text or cards.
+- **No** ambient radial glow blobs, colored blur meshes or decorative background gradients behind hero text, sections or cards.
+  - **Allowed, controlled lighting only:** (1) crisp `1px` specular top-edge highlights (`inset 0 1px 0`) on cards, panels, tables and the `dash-mock`; (2) subtle gold/blue hover glows (≤ `24px` blur, ≤ `0.25` alpha) on interactive components such as primary CTAs, tabs, rows and cards; (3) one tight focal spotlight (small radial, ≤ `0.16` alpha, fading to transparent well inside its container) behind a centerpiece visual: the `dash-mock`, the orbital core, the active 5-layer stack plane, or a CTA band. Never behind body text, never page-wide, never animated.
 - **No** generic icons sitting inside tinted circles or rounded-square badges.
 - **No** floating drop-shadow cards or glassmorphism panels.
 - **No** centered-everything symmetrical hero and section layouts.

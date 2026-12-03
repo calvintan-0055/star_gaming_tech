@@ -181,7 +181,7 @@
     left: 0;
     right: 0;
     height: 1px;
-    background: var(--text);
+    background: var(--accent-2);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform var(--dur-3) var(--ease-out);
@@ -277,8 +277,8 @@
   .page-layer .skins input { position: absolute; opacity: 0; pointer-events: none; }
   .page-layer .skins label span { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border: 1px solid var(--line-strong); border-radius: var(--radius-pill); color: var(--text-2); transition: color var(--dur-2) var(--ease-out), border-color var(--dur-2) var(--ease-out); }
   .page-layer .skins label span::before { content: ""; width: 6px; height: 6px; background: var(--c); }
-  .page-layer .skins label:hover span { color: var(--text); border-color: var(--line-hover); }
-  .page-layer .skins input:checked + span { color: var(--accent-ink); background: var(--text); border-color: var(--text); }
+  .page-layer .skins label:hover span { color: var(--text); border-color: var(--accent-2-line); }
+  .page-layer .skins input:checked + span { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
   .page-layer .skins input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   /* Back Office: agent tree */
@@ -306,7 +306,7 @@
   .page-layer .net__grid { stroke: var(--line); stroke-width: 1; vector-effect: non-scaling-stroke; }
   .page-layer .net__shield { fill: var(--line-faint); stroke: var(--line-strong); stroke-width: 1; vector-effect: non-scaling-stroke; }
   .page-layer .net__shield-label { font: 500 10px var(--font-mono); letter-spacing: .14em; fill: var(--text); }
-  .page-layer .net__link { fill: none; stroke: var(--line-hover); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .page-layer .net__link { fill: none; stroke: var(--accent-2-line); stroke-width: 1; vector-effect: non-scaling-stroke; }
   .page-layer .net__link--peer { stroke: var(--accent); stroke-dasharray: 3 6; animation: net-flow 1.4s linear infinite; }
   .page-layer .net__link--standby { stroke-dasharray: 2 5; }
   @keyframes net-flow { to { stroke-dashoffset: -18; } }
@@ -335,7 +335,7 @@
   .page-layer .lf__text { margin-top: var(--space-4); color: var(--text-2); max-width: 52ch; }
   .page-layer .lf__points { margin-top: var(--space-5); list-style: none; border-top: 1px solid var(--line); font: 400 var(--fs-14) / 1.5 var(--font-mono); color: var(--text); }
   .page-layer .lf__points li { padding-block: 9px; border-bottom: 1px solid var(--line); }
-  .page-layer .lf__points li::before { content: "— "; color: var(--line-hover); }
+  .page-layer .lf__points li::before { content: "— "; color: var(--accent-2); }
   @media (min-width: 900px) {
     .page-layer .lf__copy   { grid-column: 1 / span 5; }
     .page-layer .lf__visual { grid-column: 7 / span 6; }
@@ -345,6 +345,7 @@
 
   /* fx — small evidence readouts inside feature blocks */
   .page-layer .fx { padding: var(--space-5); border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--bg-2); font: 400 var(--fs-12) / 1.5 var(--font-mono); font-variant-numeric: tabular-nums; color: var(--text-2); }
+  .page-layer .fx { box-shadow: var(--specular); }   /* Pass 3: specular top edge */
   .page-layer .fx__head { display: flex; justify-content: space-between; gap: var(--space-4); padding-bottom: var(--space-3); margin-bottom: var(--space-2); border-bottom: 1px solid var(--line); letter-spacing: var(--tracking-mono); text-transform: uppercase; }
   .page-layer .fx__head b { font-weight: 500; color: var(--text); }
   .page-layer .fx-meter { list-style: none; }
@@ -378,7 +379,7 @@
   .page-layer .fx-grid :is(th, td) + :is(th, td) { padding-left: var(--space-3); }
   .page-layer .fx-grid tbody th { color: var(--text); }
   .page-layer .fx-grid td { color: var(--text); }
-  .page-layer .fx-grid td.no { color: var(--line-hover); }
+  .page-layer .fx-grid td.no { color: var(--text-2); }   /* "—" means "none": content, so AA */
   @media (max-width: 599px) {
     .page-layer .fx { padding: var(--space-4); }
     .page-layer .fx-flow { grid-template-columns: 1fr; gap: var(--space-3); }
@@ -561,7 +562,7 @@
   .pillars tbody th { font: 500 var(--fs-12) / 1.75 var(--font-mono); letter-spacing: var(--tracking-mono); text-transform: uppercase; color: var(--text-2); }
   .pillars td { font-size: var(--fs-16); line-height: 1.5; color: var(--text); }
   .pillars tbody tr { transition: background-color var(--dur-2) var(--ease-out); }
-  .pillars tbody tr:hover { background: var(--line-faint); }
+  .pillars tbody tr:hover { background: var(--line-faint); box-shadow: inset 2px 0 0 var(--accent-2); }
   .pillars [data-slot] { font-family: var(--font-mono); font-size: .92em; font-variant-numeric: tabular-nums; }
   @media (max-width: 799px) {
     .pillars, .pillars tbody, .pillars tr, .pillars th, .pillars td { display: block; width: auto !important; }
@@ -781,5 +782,26 @@
   }
   @media (max-width: 899px) {
     .nf__art { order: -1; max-width: 360px; }
+  }
+
+  /* ======================================================================
+     HOVER-ROW INSET — the blue hover bar (inset 2px on the row) needs room.
+     Tables run their first column flush to the row edge, so every row's
+     first cell (header included, so the column stays aligned and nothing
+     shifts on hover) gets a fixed inset. Stacked mobile layouts inset the
+     row itself. Breakpoints match each table's own stacking query.
+     ====================================================================== */
+  .lg-table tr > :first-child { padding-left: var(--space-4); }
+  @media (min-width: 700px) {
+    .resp tr > :first-child { padding-left: var(--space-4); }
+  }
+  @media (min-width: 800px) {
+    :is(.cmp, .pillars) tr > :first-child { padding-left: var(--space-4); }
+  }
+  @media (max-width: 699px) {
+    .resp tbody tr { padding-left: var(--space-4); }
+  }
+  @media (max-width: 799px) {
+    :is(.cmp, .pillars) tbody tr { padding-left: var(--space-4); }
   }
 }
