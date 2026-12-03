@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "sample": true,
+    "note": "Illustrative provider list with fictional studio names. Replace with the client's real provider list and logo permissions before launch (PLAN.md §7).",
+    "updated": "2026-12-03",
+    "categories": [
+      { "id": "live", "label": "Live Casino" },
+      { "id": "slots", "label": "Slots" },
+      { "id": "sports", "label": "Sports" },
+      { "id": "lottery", "label": "Lottery" },
+      { "id": "fishing", "label": "Fishing" },
+      { "id": "esports", "label": "Esports" },
+      { "id": "card", "label": "Card" }
+    ]
+  },
+  "providers": [
+    { "id": "northlight", "name": "Northlight Studios", "code": "NLS", "categories": ["slots"], "games": 412, "note": "High-volatility video slots with buy-feature variants.", "tags": ["Jackpots"] },
+    { "id": "lotus-live", "name": "Lotus Live", "code": "LTL", "categories": ["live", "card"], "games": 96, "note": "Baccarat, dragon tiger and sic bo from Manila studios.", "tags": ["Asia-first"] },
+    { "id": "redline", "name": "Redline Sports", "code": "RDS", "categories": ["sports", "esports"], "games": 38, "note": "Pre-match and in-play across 40+ sports, live odds feed.", "tags": [] },
+    { "id": "jade-dragon", "name": "Jade Dragon Gaming", "code": "JDG", "categories": ["slots", "fishing"], "games": 268, "note": "Asian-themed slots and multiplayer fishing arenas.", "tags": ["Asia-first"] },
+    { "id": "harbor", "name": "Harbor Interactive", "code": "HBI", "categories": ["slots", "card"], "games": 187, "note": "Classic three-reel and Megaways-style mechanics.", "tags": [] },
+    { "id": "aurora-live", "name": "Aurora Live", "code": "ARL", "categories": ["live"], "games": 142, "note": "Roulette, blackjack and game-show tables, 24/7.", "tags": ["Jackpots"] },
+    { "id": "kraken-fish", "name": "Kraken Fishing Co.", "code": "KFC", "categories": ["fishing"], "games": 34, "note": "Skill-based fishing shooters with boss rounds.", "tags": ["Asia-first", "New"] },
+    { "id": "sevenstar", "name": "SevenStar Lottery", "code": "7SL", "categories": ["lottery"], "games": 58, "note": "Keno, 4D and fast-draw lotteries every 60 seconds.", "tags": ["Asia-first"] },
+    { "id": "pulse-esports", "name": "Pulse Esports", "code": "PES", "categories": ["esports"], "games": 24, "note": "CS2, Dota 2, LoL and Valorant markets with live streams.", "tags": [] },
+    { "id": "monsoon", "name": "Monsoon Games", "code": "MSG", "categories": ["slots", "fishing", "card"], "games": 305, "note": "Local-language slots tuned for low-bandwidth mobile.", "tags": ["Asia-first"] },
+    { "id": "ironclad", "name": "Ironclad Gaming", "code": "ICG", "categories": ["slots"], "games": 221, "note": "Crash games and instant-win titles with provable fairness.", "tags": ["Crypto-ready"] },
+    { "id": "silk-road", "name": "Silk Road Card Club", "code": "SRC", "categories": ["card"], "games": 47, "note": "Teen patti, pai gow, poker variants and rummy.", "tags": ["Asia-first"] },
+    { "id": "crescent-live", "name": "Crescent Live", "code": "CSL", "categories": ["live", "card"], "games": 74, "note": "Native-speaking dealers, Thai and Vietnamese tables.", "tags": ["Asia-first"] },
+    { "id": "goldfinch", "name": "Goldfinch Slots", "code": "GFS", "categories": ["slots"], "games": 356, "note": "Licensed-theme slots and progressive jackpots.", "tags": ["Jackpots"] },
+    { "id": "vantage-sports", "name": "Vantage Sportsbook", "code": "VSB", "categories": ["sports", "esports", "lottery"], "games": 52, "note": "Asian handicap specialists, cricket and kabaddi depth.", "tags": ["Asia-first"] },
+    { "id": "pixelforge", "name": "PixelForge", "code": "PXF", "categories": ["slots", "lottery"], "games": 163, "note": "Scratch cards, mini-games and arcade slots.", "tags": ["Crypto-ready"] },
+    { "id": "tidal-fishing", "name": "Tidal Arcade", "code": "TDA", "categories": ["fishing", "slots"], "games": 88, "note": "Fishing and arcade titles with 2–6 player rooms.", "tags": ["Asia-first", "New"] },
+    { "id": "meridian-live", "name": "Meridian Live", "code": "MDL", "categories": ["live"], "games": 118, "note": "Multi-camera baccarat and speed roulette.", "tags": [] },
+    { "id": "obsidian", "name": "Obsidian Play", "code": "OBP", "categories": ["slots", "card"], "games": 244, "note": "Cluster pays, hold-and-win and table classics.", "tags": ["Jackpots"] },
+    { "id": "sakura", "name": "Sakura Pachi", "code": "SKP", "categories": ["slots", "lottery"], "games": 129, "note": "Pachislot-style mechanics and lucky-draw games.", "tags": ["Asia-first"] },
+    { "id": "frontier-esports", "name": "Frontier Esports", "code": "FRE", "categories": ["esports", "sports"], "games": 19, "note": "Virtual sports and esports simulated leagues.", "tags": ["New"] },
+    { "id": "cobalt", "name": "Cobalt Games", "code": "CBG", "categories": ["slots"], "games": 198, "note": "Lightweight HTML5 slots, under 2 MB per title.", "tags": [] },
+    { "id": "banyan-lottery", "name": "Banyan Lotto", "code": "BYL", "categories": ["lottery"], "games": 41, "note": "Matka, number games and scheduled national-style draws.", "tags": ["Asia-first"] },
+    { "id": "nova-card", "name": "Nova Card Room", "code": "NCR", "categories": ["card"], "games": 36, "note": "Multiplayer card rooms with agent-friendly rake reports.", "tags": ["Asia-first", "New"] },
+    { "id": "solstice", "name": "Solstice Gaming", "code": "SLG", "categories": ["slots", "live"], "games": 276, "note": "Slots plus a small live game-show studio.", "tags": ["Crypto-ready"] },
+    { "id": "typhoon", "name": "Typhoon Fishing", "code": "TPF", "categories": ["fishing"], "games": 27, "note": "Cannon fishing with jackpot bosses and team modes.", "tags": ["Asia-first", "Jackpots"] },
+    { "id": "kestrel", "name": "Kestrel Sports", "code": "KST", "categories": ["sports"], "games": 31, "note": "Racing, greyhounds and same-game multis.", "tags": [] },
+    { "id": "lumen", "name": "Lumen Labs", "code": "LML", "categories": ["slots", "lottery", "card"], "games": 147, "note": "Crypto-native originals: dice, plinko, mines, crash.", "tags": ["Crypto-ready"] },
+    { "id": "emerald-live", "name": "Emerald Live", "code": "EML", "categories": ["live", "card"], "games": 63, "note": "Squeeze baccarat and VIP tables with custom limits.", "tags": ["Asia-first"] },
+    { "id": "atlas", "name": "Atlas Interactive", "code": "ATI", "categories": ["slots", "sports"], "games": 211, "note": "Slots and a white-label sports widget in one feed.", "tags": [] },
+    { "id": "ember", "name": "Ember Gaming", "code": "EMG", "categories": ["slots", "fishing"], "games": 119, "note": "Thai-localised slots and fishing with local payment hooks.", "tags": ["Asia-first", "New"] },
+    { "id": "quartz-esports", "name": "Quartz Esports", "code": "QZE", "categories": ["esports"], "games": 16, "note": "Tier-1 and tier-2 tournaments with player-prop markets.", "tags": [] }
+  ]
+}

@@ -1,0 +1,278 @@
+/* ==========================================================================
+   Star Gaming Tech — base
+   Reset, element defaults, type, layout primitives (container, 12-col grid,
+   section), accessibility helpers, reduced motion.
+   ========================================================================== */
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--header-h) + var(--space-4));
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+
+  /* Lenis (motion.js) owns smooth scrolling when it runs: native smooth
+     scrolling must be off or the two fight. Rules from lenis@1.3.30/dist/lenis.css. */
+  html.lenis { scroll-behavior: auto; }
+  html.lenis, html.lenis body { height: auto; }
+  .lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
+  .lenis [data-lenis-prevent], .lenis [data-lenis-prevent-wheel], .lenis [data-lenis-prevent-touch] { overscroll-behavior: contain; }
+  .lenis.lenis-smooth iframe { pointer-events: none; }
+
+  /* SplitText line masks (motion.js): room for Sora's descenders under the
+     tight display leading, without changing the line box. */
+  .split-line-mask { padding-bottom: .12em; margin-bottom: -.12em; }
+  html.is-locked { overflow: hidden; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 var(--fs-16) / var(--lh-body) var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-synthesis: none;          /* variable fonts carry real weights; never fake bold/italic */
+    font-optical-sizing: auto;
+    overflow-x: clip;
+  }
+
+  /* Tactile grain: a 2% greyscale noise tile fixed over the whole viewport.
+     Top-most but inert (pointer-events: none, aria-free pseudo-element), so it
+     adds depth to flat navy without touching layout, stacking or hit-testing. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-grain);
+    pointer-events: none;
+    background: var(--grain) 0 0 / 160px 160px repeat;
+    opacity: var(--grain-opacity);
+  }
+  @media print {
+    body::before { display: none; }
+  }
+
+  img, svg, video, canvas, picture { display: block; max-width: 100%; }
+  img { height: auto; }
+  input, button, textarea, select { font: inherit; color: inherit; }
+  button { background: none; border: 0; padding: 0; cursor: pointer; }
+  [hidden] { display: none !important; }
+
+  /* ---- Type ---------------------------------------------------------- */
+  h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: var(--lh-snug);
+    letter-spacing: var(--tracking-tight);
+    color: var(--text);
+    text-wrap: balance;
+  }
+  /* Display steps: tight leading, negative tracking that tightens as size grows. */
+  h1, .h1 { font-size: var(--fs-56); line-height: var(--lh-heading); letter-spacing: var(--tracking-display); }
+  h2, .h2 { font-size: var(--fs-40); line-height: var(--lh-heading); letter-spacing: var(--tracking-heading); }
+  .h-32  { font-size: var(--fs-32); line-height: var(--lh-tight); letter-spacing: -.025em; }
+  h3, .h3 { font-size: var(--fs-24); letter-spacing: var(--tracking-tight); }
+  h4, .h4 { font-size: var(--fs-20); letter-spacing: -.012em; }
+
+  p { margin: 0; text-wrap: pretty; }
+  /* Body measure: running copy stays within 65ch. Scoped to unclassed paragraphs
+     and copy-role classes, so paragraphs used as full-width rows (hairline
+     heads, ledgers, error lines) keep their width. Components may go narrower. */
+  :is(p:not([class]), li:not([class]) > p, .lead,
+      [class*="__text"], [class*="__lead"], [class*="__sum"], [class*="__answer"], [class*="__desc"], [class*="__note"]) {
+    max-width: var(--measure);
+  }
+  ul, ol { margin: 0; padding: 0; }
+  ul[role="list"], ol[role="list"] { list-style: none; }
+
+  a {
+    color: var(--accent-2);
+    text-decoration-thickness: 1px;
+    text-underline-offset: .2em;
+    transition: color var(--dur-1) var(--ease-out);
+  }
+  a:hover { color: var(--accent-2-hover); }
+
+  strong, b { font-weight: 600; color: var(--text); }
+  small { font-size: var(--fs-14); }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  ::selection { background: var(--accent); color: var(--accent-ink); }
+
+  /* ---- Text helpers --------------------------------------------------- */
+  /* Telemetry layer: 11–12px uppercase JetBrains Mono, wide tracking. */
+  .eyebrow {
+    display: inline-block;
+    font: 500 var(--fs-12) / 1.5 var(--font-mono);
+    letter-spacing: var(--tracking-mono);
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+    color: var(--text-2);
+  }
+
+  /* Section label: "MODELS ────────" (a hairline runs to the column edge) */
+  .section-index {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    font: 500 var(--fs-12) / 1 var(--font-mono);
+    letter-spacing: var(--tracking-mono);
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+    color: var(--text-2);
+  }
+  .section-index b { font-weight: 500; color: var(--text); }
+  .section-index::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+  .lead {
+    font-size: var(--fs-20);
+    line-height: 1.55;
+    color: var(--text-2);
+    max-width: 60ch;
+  }
+  .muted { color: var(--text-2); }
+  .num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -.01em;
+  }
+  .prose { max-width: var(--measure); }
+  .prose > * + * { margin-top: 1em; }
+
+  /* ---- Layout --------------------------------------------------------- */
+  .container {
+    width: 100%;
+    max-width: calc(var(--container) + 2 * var(--page-pad));
+    margin-inline: auto;
+    padding-inline: var(--page-pad);
+  }
+
+  /* 12-column grid. Children span full width below 900px unless given .sm-*. */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    gap: var(--gutter);
+  }
+  .grid > * { grid-column: 1 / -1; min-width: 0; }
+
+  @media (min-width: 600px) {
+    .grid > .sm-4 { grid-column: span 4; }
+    .grid > .sm-6 { grid-column: span 6; }
+  }
+  @media (min-width: 900px) {
+    .grid > .col-2  { grid-column: span 2; }
+    .grid > .col-3  { grid-column: span 3; }
+    .grid > .col-4  { grid-column: span 4; }
+    .grid > .col-5  { grid-column: span 5; }
+    .grid > .col-6  { grid-column: span 6; }
+    .grid > .col-7  { grid-column: span 7; }
+    .grid > .col-8  { grid-column: span 8; }
+    .grid > .col-9  { grid-column: span 9; }
+    .grid > .col-10 { grid-column: span 10; }
+    .grid > .col-12 { grid-column: 1 / -1; }
+  }
+
+  .section { padding-block: var(--section-y); }
+  .section--raised { background: var(--bg-2); }
+
+  /* Header is fixed, so main content starts below it. Heroes that should sit
+     under the transparent header can cancel this with margin-top: calc(-1 * var(--header-h)). */
+  .site-main { position: relative; padding-top: var(--header-h); }
+
+  /* Architectural grid guides: faint 1px verticals at the container edges and at
+     the gutter centres of the 3 / 6 / 9 column marks. One per page, first child of
+     <main>. Section content sits above it (z-index 1). */
+  .guides {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+  }
+  .guides::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: min(100% - 2 * var(--page-pad), var(--container));
+    margin-inline: auto;
+    --g: linear-gradient(var(--line-faint), var(--line-faint));
+    background:
+      var(--g) 0 0 / 1px 100% no-repeat,
+      var(--g) calc(25% - var(--gutter) / 4) 0 / 1px 100% no-repeat,
+      var(--g) 50% 0 / 1px 100% no-repeat,
+      var(--g) calc(75% + var(--gutter) / 4) 0 / 1px 100% no-repeat,
+      var(--g) 100% 0 / 1px 100% no-repeat;
+  }
+  @media (max-width: 899px) {
+    .guides::before {
+      background:
+        var(--g) 0 0 / 1px 100% no-repeat,
+        var(--g) 100% 0 / 1px 100% no-repeat;
+    }
+  }
+  .site-main > section > .container { position: relative; z-index: 1; }
+
+  /* ---- Accessibility -------------------------------------------------- */
+  /* Landmarks focused by an in-page link (motion.js) take focus without a ring. */
+  [data-anchor-target]:focus { outline: none; }
+  .visually-hidden {
+    position: absolute !important;
+    width: 1px; height: 1px;
+    padding: 0; margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .skip-link {
+    position: fixed;
+    top: var(--space-3);
+    left: var(--space-3);
+    z-index: calc(var(--z-drawer) + 1);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius);
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-weight: 600;
+    text-decoration: none;
+    transform: translateY(-200%);
+    transition: transform var(--dur-2) var(--ease-out);
+  }
+  .skip-link:focus-visible { transform: none; color: var(--accent-ink); }
+}
+
+/* Numeric enforcement: metrics, stats, tables and telemetry always use tabular
+   figures. In the utilities layer on purpose: component rules that use the `font`
+   shorthand reset font-variant-numeric, and a later layer wins regardless. */
+@layer utilities {
+  :is(table, dl, time, data, output, code, kbd, samp, .num, .code, .spec, .facts, .kv, .dash-mock,
+      [class*="stat"], [class*="kpi"], [class*="metric"], [data-count], [data-slot]),
+  :is(table, dl, .spec, .facts, .kv, .dash-mock, [class*="stat"], [class*="kpi"], [class*="metric"]) * {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* All motion off for people who ask for it. Unlayered so nothing can override it. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}

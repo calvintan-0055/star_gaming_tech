@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- partial:head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070B1A">
+<meta name="color-scheme" content="dark">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="../assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/jetbrains-mono-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../assets/img/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/tokens.css?v=20261203.22">
+<link rel="stylesheet" href="../assets/css/base.css?v=20261203.22">
+<link rel="stylesheet" href="../assets/css/components.css?v=20261203.22">
+<link rel="stylesheet" href="../assets/css/pages.css?v=20261203.22">
+<script src="../assets/js/main.js?v=20261203.22" defer></script>
+<script src="../assets/js/vendor/lenis.min.js?v=1.3.30" defer></script>
+<script src="../assets/js/vendor/gsap.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/vendor/ScrollTrigger.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/vendor/SplitText.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/vendor/DrawSVGPlugin.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/motion.js?v=20261203.22" defer></script>
+<!-- /partial:head -->
+<title>Compare White Label, Turnkey &amp; Game API · Star Gaming Tech</title>
+<meta name="description" content="Compare White Label, Turnkey and Game API side by side: licence, launch time, branding, data ownership, customisation, payments, support and pricing. Or answer three questions and get a recommendation.">
+<link rel="canonical" href="https://[[DOMAIN]]/solutions/compare.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Star Gaming Tech">
+<meta property="og:title" content="Which launch model fits? Compare all three">
+<meta property="og:description" content="Eight criteria side by side, plus a 3-question model picker.">
+<meta property="og:url" content="https://[[DOMAIN]]/solutions/compare.html">
+<meta property="og:image" content="https://[[DOMAIN]]/assets/img/og/compare.png">
+<meta name="twitter:card" content="summary_large_image">
+<script src="../assets/js/quiz.js?v=20261203.22" defer></script>
+</head>
+<body class="page-compare">
+<!-- partial:header -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="logo" href="../index.html" aria-label="Star Gaming Tech home">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <ellipse cx="16" cy="16" rx="14" ry="6.5" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"/>
+        <path fill="currentColor" d="M16 5.5c.7 5.2 5.3 9.8 10.5 10.5-5.2.7-9.8 5.3-10.5 10.5-.7-5.2-5.3-9.8-10.5-10.5 5.2-.7 9.8-5.3 10.5-10.5Z"/>
+        <circle fill="currentColor" cx="23.5" cy="7.3" r="1.6"/>
+      </svg>
+      <span class="logo__word">Star Gaming <span>Tech</span></span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Main">
+      <ul class="primary-nav__list">
+
+        <!-- Solutions mega menu -->
+        <li class="nav-item" data-mega>
+          <button class="nav-link nav-trigger" type="button" aria-expanded="false" aria-controls="mega-solutions" data-section="solutions" data-current>
+            Solutions
+            <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg>
+          </button>
+          <div class="mega" id="mega-solutions">
+            <div class="container mega__inner">
+              <div class="mega__main">
+                <p class="mega__label">Three ways to launch</p>
+                <ul class="mega-cards" role="list">
+                  <li>
+                    <a class="mega-card" href="../solutions/white-label.html">
+                      <span class="code">01 / WL</span>
+                      <span class="mega-card__title">White Label <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                      <span class="mega-card__desc">Launch under our licence on our platform. The fastest way to market.</span>
+                      <span class="mega-card__meta">Licence: ours</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-card" href="../solutions/turnkey.html">
+                      <span class="code">02 / TK</span>
+                      <span class="mega-card__title">Turnkey <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                      <span class="mega-card__desc">Your licence, our full platform. You own the brand, data and payment setup.</span>
+                      <span class="mega-card__meta">Licence: yours</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-card" href="../solutions/game-api.html">
+                      <span class="code">03 / API</span>
+                      <span class="mega-card__title">Game API <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                      <span class="mega-card__desc">Add our full provider catalogue to the site you already run.</span>
+                      <span class="mega-card__meta">One integration</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mega__aside">
+                <a class="mega-feature" href="../solutions/compare.html" aria-current="page">
+                  <svg class="mega-feature__art" viewBox="0 0 240 110" aria-hidden="true">
+                    <g class="art-orbit">
+                      <ellipse class="art-line" cx="120" cy="55" rx="34" ry="14"/>
+                      <ellipse class="art-line" cx="120" cy="55" rx="70" ry="28"/>
+                      <ellipse class="art-line" cx="120" cy="55" rx="108" ry="44"/>
+                      <circle class="art-node" cx="149.4" cy="48" r="3"/>
+                      <circle class="art-node" cx="70.5" cy="74.8" r="3"/>
+                      <circle class="art-node" cx="215.4" cy="34.3" r="3"/>
+                    </g>
+                    <path class="art-gold" d="M120 40c.8 7.8 7.2 14.2 15 15-7.8.8-14.2 7.2-15 15-.8-7.8-7.2-14.2-15-15 7.8-.8 14.2-7.2 15-15Z"/>
+                  </svg>
+                  <span class="mega-feature__title">Not sure which fits?</span>
+                  <span class="mega-feature__desc">Compare licence, launch time, data ownership and pricing side by side. Or answer 3 questions and get a recommendation.</span>
+                  <span class="mega-feature__cta">Compare models <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Platform mega menu -->
+        <li class="nav-item" data-mega>
+          <button class="nav-link nav-trigger" type="button" aria-expanded="false" aria-controls="mega-platform" data-section="platform">
+            Platform
+            <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg>
+          </button>
+          <div class="mega" id="mega-platform">
+            <div class="container mega__inner">
+              <div class="mega__main">
+                <p class="mega__label">Five layers, one in-house stack</p>
+                <ul class="mega-rows" role="list">
+                  <li>
+                    <a class="mega-row" href="../platform/frontend.html">
+                      <span class="code">01</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Front-End &amp; Apps</span><span class="mega-row__desc">Branded web, PWA and Android apps with your own skin.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/back-office.html">
+                      <span class="code">02</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Back Office &amp; Agents</span><span class="mega-row__desc">Players, risk, reports and multi-level agent trees.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/payments.html">
+                      <span class="code">03</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Payments</span><span class="mega-row__desc">Local e-wallets, instant bank rails and crypto in one cashier.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/growth.html">
+                      <span class="code">04</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Operations &amp; Growth</span><span class="mega-row__desc">CRM, bonuses, segments and BI on live data.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/infrastructure.html">
+                      <span class="code">05</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Infrastructure &amp; Security</span><span class="mega-row__desc">DDoS scrubbing, edge CDN and multi-region failover.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mega__aside">
+                <a class="mega-feature" href="../platform/index.html">
+                  <svg class="mega-feature__art" viewBox="0 0 240 110" aria-hidden="true">
+                    <path class="art-plate" style="--i:0" d="M120 70l70 16-70 16-70-16Z"/>
+                    <path class="art-plate" style="--i:1" d="M120 56l70 16-70 16-70-16Z"/>
+                    <path class="art-plate" style="--i:2" d="M120 42l70 16-70 16-70-16Z"/>
+                    <path class="art-plate" style="--i:3" d="M120 28l70 16-70 16-70-16Z"/>
+                    <path class="art-plate art-plate--top" style="--i:4" d="M120 14l70 16-70 16-70-16Z"/>
+                  </svg>
+                  <span class="mega-feature__title">Built in-house, end to end</span>
+                  <span class="mega-feature__desc">See how the five layers fit together, from player apps down to the servers.</span>
+                  <span class="mega-feature__cta">Platform overview <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="../games.html">Games</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn--telegram" href="https://t.me/[[TELEGRAM_HANDLE]]" aria-label="Chat on Telegram">
+        <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg>
+        <span class="btn__label">Telegram</span>
+      </a>
+      <a class="btn btn--primary" href="../contact.html">Book a demo</a>
+    </div>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu" data-drawer-toggle>
+      <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-menu"/></svg>
+    </button>
+    <a class="btn btn--secondary nav-fallback" href="#site-footer">Menu</a>
+  </div>
+</header>
+
+<!-- Mobile drawer (< 900px). Kept outside <header> so its fixed position isn't trapped by the header's backdrop-filter. -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+  <div class="drawer__head">
+    <a class="logo" href="../index.html" aria-label="Star Gaming Tech home">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <ellipse cx="16" cy="16" rx="14" ry="6.5" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"/>
+        <path fill="currentColor" d="M16 5.5c.7 5.2 5.3 9.8 10.5 10.5-5.2.7-9.8 5.3-10.5 10.5-.7-5.2-5.3-9.8-10.5-10.5 5.2-.7 9.8-5.3 10.5-10.5Z"/>
+        <circle fill="currentColor" cx="23.5" cy="7.3" r="1.6"/>
+      </svg>
+      <span class="logo__word">Star Gaming <span>Tech</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Close menu" data-drawer-close>
+      <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-close"/></svg>
+    </button>
+  </div>
+
+  <nav class="drawer__body" aria-label="Main">
+    <details class="drawer__group" name="drawer-menu">
+      <summary>Solutions <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg></summary>
+      <ul class="drawer__sub" role="list">
+        <li><a class="drawer__sublink" href="../solutions/white-label.html"><span class="code">01</span><span class="drawer__subtext"><span class="drawer__subtitle">White Label</span><span class="drawer__subdesc">Our licence, fastest launch</span></span></a></li>
+        <li><a class="drawer__sublink" href="../solutions/turnkey.html"><span class="code">02</span><span class="drawer__subtext"><span class="drawer__subtitle">Turnkey</span><span class="drawer__subdesc">Your licence, our full platform</span></span></a></li>
+        <li><a class="drawer__sublink" href="../solutions/game-api.html"><span class="code">03</span><span class="drawer__subtext"><span class="drawer__subtitle">Game API</span><span class="drawer__subdesc">Add games to your existing site</span></span></a></li>
+        <li><a class="drawer__sublink" href="../solutions/compare.html" aria-current="page"><span class="code">04</span><span class="drawer__subtext"><span class="drawer__subtitle">Compare models</span><span class="drawer__subdesc">Side by side, plus a 3-question picker</span></span></a></li>
+      </ul>
+    </details>
+
+    <details class="drawer__group" name="drawer-menu">
+      <summary>Platform <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg></summary>
+      <ul class="drawer__sub" role="list">
+        <li><a class="drawer__sublink" href="../platform/index.html"><span class="code">00</span><span class="drawer__subtext"><span class="drawer__subtitle">Platform overview</span><span class="drawer__subdesc">How the five layers fit together</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/frontend.html"><span class="code">01</span><span class="drawer__subtext"><span class="drawer__subtitle">Front-End &amp; Apps</span><span class="drawer__subdesc">Branded web and mobile sites</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/back-office.html"><span class="code">02</span><span class="drawer__subtext"><span class="drawer__subtitle">Back Office &amp; Agents</span><span class="drawer__subdesc">Players, risk, reports, agents</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/payments.html"><span class="code">03</span><span class="drawer__subtext"><span class="drawer__subtitle">Payments</span><span class="drawer__subdesc">Local methods and crypto</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/growth.html"><span class="code">04</span><span class="drawer__subtext"><span class="drawer__subtitle">Operations &amp; Growth</span><span class="drawer__subdesc">CRM, bonuses and BI</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/infrastructure.html"><span class="code">05</span><span class="drawer__subtext"><span class="drawer__subtitle">Infrastructure &amp; Security</span><span class="drawer__subdesc">DDoS protection, CDN, failover</span></span></a></li>
+      </ul>
+    </details>
+
+    <a class="drawer__link" href="../games.html">Games</a>
+    <a class="drawer__link" href="../about.html">About</a>
+    <a class="drawer__link" href="../contact.html">Contact</a>
+  </nav>
+
+  <div class="drawer__cta">
+    <a class="btn btn--telegram btn--lg" href="https://t.me/[[TELEGRAM_HANDLE]]">
+      <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg>
+      Telegram
+    </a>
+    <a class="btn btn--primary btn--lg" href="../contact.html">Book a demo</a>
+  </div>
+</div>
+<!-- /partial:header -->
+
+<main id="main" class="site-main">
+  <div class="guides" aria-hidden="true"></div>
+
+  <!-- ==================================================================
+       01 · PAGE HERO
+       ================================================================== -->
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li>Solutions</li>
+          <li><span aria-current="page">Compare models</span></li>
+        </ol>
+      </nav>
+      <div class="grid page-hero__head">
+        <h1 class="page-hero__title" id="page-title">Three models. Eight differences that matter.</h1>
+        <p class="page-hero__lead">All three run on the same in-house platform. They differ in whose licence you trade under, who owns what, and how soon you go live. <a href="#picker">Not sure? Answer three questions.</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       02 · COMPARISON TABLE — hairline data matrix, sticky column header.
+       Launch windows and pricing types are drafts to confirm with the client.
+       ================================================================== -->
+  <section class="section cmp-section" aria-labelledby="cmp-title">
+    <div class="container">
+      <header class="grid section-head">
+        <p class="section-index">Side by side</p>
+        <h2 class="section-head__title" id="cmp-title">What changes between models.</h2>
+        <p class="section-head__aside">Read across a row to compare one criterion. The model picker below highlights the column that fits you.</p>
+      </header>
+
+      <table class="cmp" data-compare>
+        <caption class="visually-hidden">White Label, Turnkey and Game API compared across nine criteria</caption>
+        <thead>
+          <tr>
+            <th scope="col">Criterion</th>
+            <th scope="col" data-col="wl"><span class="cmp__model"><span class="code"><b>A</b> · WL</span><strong>White Label</strong><span>2–4 weeks</span></span><span class="cmp__badge">Recommended</span></th>
+            <th scope="col" data-col="tk"><span class="cmp__model"><span class="code"><b>B</b> · TK</span><strong>Turnkey</strong><span>6–10 weeks</span></span><span class="cmp__badge">Recommended</span></th>
+            <th scope="col" data-col="api"><span class="cmp__model"><span class="code"><b>C</b> · API</span><strong>Game API</strong><span>1–3 weeks</span></span><span class="cmp__badge">Recommended</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><span class="code">00</span>Best for</th>
+            <td data-col="wl" data-label="White Label">New brands, and agents or affiliates becoming operators.</td>
+            <td data-col="tk" data-label="Turnkey">Licensed operators who want full control, or are leaving another platform.</td>
+            <td data-col="api" data-label="Game API">Operators with a working site who need more game content.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="code">01</span>Licence</th>
+            <td data-col="wl" data-label="White Label"><span class="tag">Ours</span><b>None needed from you</b>We confirm our licence covers your markets before you sign.</td>
+            <td data-col="tk" data-label="Turnkey"><span class="tag">Yours</span><b>Runs under your licence</b>We support audits and certification with documentation.</td>
+            <td data-col="api" data-label="Game API"><span class="tag">Yours</span><b>Added to your operation</b>Providers are checked against your licence before go-live.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="code">02</span>Time to launch</th>
+            <td data-col="wl" data-label="White Label" data-slot="WL_WEEKS"><b>2–4 weeks</b>From signed plan to first real deposit.<span class="weeks" style="--from:2;--to:4" aria-hidden="true"><i></i></span></td>
+            <td data-col="tk" data-label="Turnkey" data-slot="TK_WEEKS"><b>6–10 weeks</b>Depends on custom design and payment accounts.<span class="weeks" style="--from:6;--to:10" aria-hidden="true"><i></i></span></td>
+            <td data-col="api" data-label="Game API" data-slot="API_WEEKS"><b>1–3 weeks</b>One wallet integration, then providers switch on.<span class="weeks" style="--from:1;--to:3" aria-hidden="true"><i></i></span></td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="code">03</span>Branding</th>
+            <td data-col="wl" data-label="White Label"><b>Your brand, our templates</b>Logo, colours, domain and tone; custom design optional.</td>
+            <td data-col="tk" data-label="Turnkey"><b>Fully custom</b>Bespoke front end and apps, or start from a template.</td>
+            <td data-col="api" data-label="Game API"><b>Your existing site</b>Games open inside your lobby and your branding.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="code">04</span>Data ownership</th>
+            <td data-col="wl" data-label="White Label"><b>Full access and export</b>Ownership is set in the contract and moves with you to Turnkey.</td>
+            <td data-col="tk" data-label="Turnkey"><b>Yours</b>Player, payment and game data, with full export.</td>
+            <td data-col="api" data-label="Game API"><b>Yours</b>We hold only the game-round records providers require.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="code">05</span>Customisation</th>
+            <td data-col="wl" data-label="White Label"><b>Configuration</b>Theme, lobby order, bonuses and payment mix.</td>
+            <td data-col="tk" data-label="Turnkey"><b>Everything</b>Features, third-party integrations and roadmap input.</td>
+            <td data-col="api" data-label="Game API"><b>Content layer</b>Game selection, lobby feeds and wallet mode.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="code">06</span>Payments</th>
+            <td data-col="wl" data-label="White Label"><b>Our cashier and accounts</b>Local methods, cards and crypto, settled by us.</td>
+            <td data-col="tk" data-label="Turnkey"><b>Our cashier, your accounts</b>You hold the merchant relationships.</td>
+            <td data-col="api" data-label="Game API"><b>Your cashier</b>Seamless or transfer wallet into your existing system.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="code">07</span>Support</th>
+            <td data-col="wl" data-label="White Label"><b>24/7 technical</b>Launch support included; you run first-line player support.</td>
+            <td data-col="tk" data-label="Turnkey"><b>24/7 technical + account manager</b>Named contact and scheduled reviews.</td>
+            <td data-col="api" data-label="Game API"><b>24/7 integration and ops</b>Shared channel with our integration team.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="code">08</span>Pricing</th>
+            <td data-col="wl" data-label="White Label"><b>Setup fee + revenue share</b>Lowest upfront cost.</td>
+            <td data-col="tk" data-label="Turnkey"><b>Setup fee + monthly licence</b>Predictable fixed cost.</td>
+            <td data-col="api" data-label="Game API"><b>Revenue share on GGR</b>Pay as your players play.</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td></td>
+            <td data-col="wl"><a class="arrow-link" href="white-label.html">Explore White Label <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></a></td>
+            <td data-col="tk"><a class="arrow-link" href="turnkey.html">Explore Turnkey <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></a></td>
+            <td data-col="api"><a class="arrow-link" href="game-api.html">Explore Game API <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></a></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       03 · MODEL PICKER — interactive explorer (assets/js/quiz.js).
+       Same markup is reusable on Home with data-root="".
+       ================================================================== -->
+  <section class="section" id="picker" aria-labelledby="picker-title" style="padding-top: 0;">
+    <div class="container">
+      <header class="grid section-head">
+        <p class="section-index">Model picker</p>
+        <h2 class="section-head__title" id="picker-title">Not sure which fits? Three questions.</h2>
+        <p class="section-head__aside">Your answers stay in your browser. The recommended column lights up in the table above.</p>
+      </header>
+
+      <div class="grid quiz" data-quiz data-root="../">
+        <form class="quiz__form" aria-label="Model picker">
+          <fieldset class="quiz-q">
+            <legend><span class="quiz-q__n">Q1 / 03</span><span class="quiz-q__title">Do you hold a gaming licence?</span></legend>
+            <div class="quiz-opts">
+              <label class="quiz-opt"><input type="radio" name="licence" value="none"><span><b>No</b><small>And I'd rather not manage one</small></span></label>
+              <label class="quiz-opt"><input type="radio" name="licence" value="applying"><span><b>Applying</b><small>In progress, not granted yet</small></span></label>
+              <label class="quiz-opt"><input type="radio" name="licence" value="own"><span><b>Yes</b><small>Active licence for my markets</small></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="quiz-q">
+            <legend><span class="quiz-q__n">Q2 / 03</span><span class="quiz-q__title">Do you already run a gaming site?</span></legend>
+            <div class="quiz-opts">
+              <label class="quiz-opt"><input type="radio" name="site" value="fresh"><span><b>No</b><small>Starting a new brand</small></span></label>
+              <label class="quiz-opt"><input type="radio" name="site" value="keep"><span><b>Yes, keep it</b><small>I need more game content</small></span></label>
+              <label class="quiz-opt"><input type="radio" name="site" value="replace"><span><b>Yes, replace it</b><small>Moving off my current platform</small></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="quiz-q">
+            <legend><span class="quiz-q__n">Q3 / 03</span><span class="quiz-q__title">When do you need to be live?</span></legend>
+            <div class="quiz-opts">
+              <label class="quiz-opt"><input type="radio" name="time" value="asap"><span><b>Within a month</b><small>Speed matters most</small></span></label>
+              <label class="quiz-opt"><input type="radio" name="time" value="quarter"><span><b>1–3 months</b><small>A planned launch</small></span></label>
+              <label class="quiz-opt"><input type="radio" name="time" value="flexible"><span><b>No fixed date</b><small>Getting it right matters more</small></span></label>
+            </div>
+          </fieldset>
+        </form>
+
+        <aside class="quiz__result" data-quiz-result aria-live="polite" aria-label="Recommendation">
+          <div class="quiz__progress"><span class="quiz__steps" aria-hidden="true"><i></i><i></i><i></i></span><span data-quiz-progress>0 / 3 answered</span></div>
+          <div class="quiz__idle" data-quiz-idle>
+            <p>Answer all three to see which model fits, why, and how soon you could launch.</p>
+          </div>
+          <div class="quiz__out" data-quiz-out hidden></div>
+          <button class="quiz__reset" type="button" data-quiz-reset hidden>Start over</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       04 · CTA BAND
+       ================================================================== -->
+  <section class="cta-band" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="grid cta-band__grid">
+        <p class="section-index">Next step</p>
+        <div class="cta-band__copy">
+          <h2 class="cta-band__title" id="cta-title">Still deciding? We'll walk through it with you.</h2>
+          <p class="cta-band__text">A 30-minute call to check your markets, licence status and timeline, and recommend a model in writing.</p>
+          <div class="cta-band__ctas">
+            <a class="btn btn--primary btn--lg" href="../contact.html">Book a demo <svg class="icon icon--arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></a>
+            <a class="btn btn--telegram btn--lg" href="https://t.me/[[TELEGRAM_HANDLE]]"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg>Chat on Telegram</a>
+          </div>
+        </div>
+        <div class="cta-band__aside">
+          <p class="cta-band__agenda-label">On the call</p>
+          <ol class="cta-band__agenda">
+            <li>Check your licence and target markets</li>
+            <li>Compare launch windows for your case</li>
+            <li>Walk through the back office, live</li>
+            <li>Get a written model recommendation</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- partial:footer -->
+<footer class="site-footer" id="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="Footer">
+      <div>
+        <h2 class="footer-nav__title">Solutions</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../solutions/white-label.html">White Label</a></li>
+          <li><a href="../solutions/turnkey.html">Turnkey</a></li>
+          <li><a href="../solutions/game-api.html">Game API &amp; Aggregation</a></li>
+          <li><a href="../solutions/compare.html" aria-current="page">Compare models</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-nav__title">Platform</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../platform/index.html">Overview</a></li>
+          <li><a href="../platform/frontend.html">Front-End &amp; Apps</a></li>
+          <li><a href="../platform/back-office.html">Back Office &amp; Agents</a></li>
+          <li><a href="../platform/payments.html">Payments</a></li>
+          <li><a href="../platform/growth.html">Operations &amp; Growth</a></li>
+          <li><a href="../platform/infrastructure.html">Infrastructure &amp; Security</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-nav__title">Company</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-nav__title">Legal</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../legal/privacy.html">Privacy policy</a></li>
+          <li><a href="../legal/terms.html">Terms of use</a></li>
+          <li><a href="../legal/cookies.html">Cookie policy</a></li>
+          <li><a href="../legal/responsible-gaming.html">Responsible gaming</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="footer-brand">
+      <div class="footer-brand__lockup">
+        <a class="logo" href="../index.html" aria-label="Star Gaming Tech home">
+          <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <ellipse cx="16" cy="16" rx="14" ry="6.5" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"/>
+            <path fill="currentColor" d="M16 5.5c.7 5.2 5.3 9.8 10.5 10.5-5.2.7-9.8 5.3-10.5 10.5-.7-5.2-5.3-9.8-10.5-10.5 5.2-.7 9.8-5.3 10.5-10.5Z"/>
+            <circle fill="currentColor" cx="23.5" cy="7.3" r="1.6"/>
+          </svg>
+          <span class="logo__word">Star Gaming <span>Tech</span></span>
+        </a>
+        <p class="footer-brand__tagline">One in-house platform. Three ways to launch. Live fast, stay online.</p>
+      </div>
+      <ul class="social" role="list">
+        <li><a href="https://t.me/[[TELEGRAM_HANDLE]]" aria-label="Telegram"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg></a></li>
+        <li><a href="https://wa.me/[[WHATSAPP_NUMBER]]" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-whatsapp"/></svg></a></li>
+        <li><a href="mailto:[[EMAIL]]" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-mail"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/[[LINKEDIN_SLUG]]" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-linkedin"/></svg></a></li>
+      </ul>
+    </div>
+
+    <div class="footer-legal">
+      <p>&copy; 2026 Star Gaming Tech. All rights reserved.</p>
+      <p class="footer-rg">
+        <span class="age-badge" aria-hidden="true">18+</span>
+        <span>Star Gaming Tech supplies software to licensed operators and does not offer gambling to the public. Gambling is for adults 18+ (or the legal age where you live) only. Play responsibly. Read our <a href="../legal/responsible-gaming.html">responsible gaming statement</a>.</span>
+      </p>
+    </div>
+  </div>
+</footer>
+<!-- /partial:footer -->
+</body>
+</html>

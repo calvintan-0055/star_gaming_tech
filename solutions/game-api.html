@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- partial:head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070B1A">
+<meta name="color-scheme" content="dark">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="../assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/jetbrains-mono-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../assets/img/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/tokens.css?v=20261203.22">
+<link rel="stylesheet" href="../assets/css/base.css?v=20261203.22">
+<link rel="stylesheet" href="../assets/css/components.css?v=20261203.22">
+<link rel="stylesheet" href="../assets/css/pages.css?v=20261203.22">
+<script src="../assets/js/main.js?v=20261203.22" defer></script>
+<script src="../assets/js/vendor/lenis.min.js?v=1.3.30" defer></script>
+<script src="../assets/js/vendor/gsap.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/vendor/ScrollTrigger.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/vendor/SplitText.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/vendor/DrawSVGPlugin.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/motion.js?v=20261203.22" defer></script>
+<!-- /partial:head -->
+<title>Game API &amp; Aggregation: Every Provider, One Wallet API · Star Gaming Tech</title>
+<meta name="description" content="Add the full Star Gaming Tech game catalogue to the casino or sportsbook you already run. One seamless-wallet API, 80+ providers, live in 1–3 weeks. Revenue share on GGR.">
+<link rel="canonical" href="https://[[DOMAIN]]/solutions/game-api.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Star Gaming Tech">
+<meta property="og:title" content="Game API: our whole catalogue behind one wallet API">
+<meta property="og:description" content="Sandbox on day one, live in 1–3 weeks. Revenue share on GGR.">
+<meta property="og:url" content="https://[[DOMAIN]]/solutions/game-api.html">
+<meta property="og:image" content="https://[[DOMAIN]]/assets/img/og/game-api.png">
+<meta name="twitter:card" content="summary_large_image">
+<script src="../assets/js/solution.js?v=20261203.22" defer></script>
+</head>
+<body class="page-game-api page-solution">
+<!-- partial:header -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="logo" href="../index.html" aria-label="Star Gaming Tech home">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <ellipse cx="16" cy="16" rx="14" ry="6.5" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"/>
+        <path fill="currentColor" d="M16 5.5c.7 5.2 5.3 9.8 10.5 10.5-5.2.7-9.8 5.3-10.5 10.5-.7-5.2-5.3-9.8-10.5-10.5 5.2-.7 9.8-5.3 10.5-10.5Z"/>
+        <circle fill="currentColor" cx="23.5" cy="7.3" r="1.6"/>
+      </svg>
+      <span class="logo__word">Star Gaming <span>Tech</span></span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Main">
+      <ul class="primary-nav__list">
+
+        <!-- Solutions mega menu -->
+        <li class="nav-item" data-mega>
+          <button class="nav-link nav-trigger" type="button" aria-expanded="false" aria-controls="mega-solutions" data-section="solutions" data-current>
+            Solutions
+            <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg>
+          </button>
+          <div class="mega" id="mega-solutions">
+            <div class="container mega__inner">
+              <div class="mega__main">
+                <p class="mega__label">Three ways to launch</p>
+                <ul class="mega-cards" role="list">
+                  <li>
+                    <a class="mega-card" href="../solutions/white-label.html">
+                      <span class="code">01 / WL</span>
+                      <span class="mega-card__title">White Label <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                      <span class="mega-card__desc">Launch under our licence on our platform. The fastest way to market.</span>
+                      <span class="mega-card__meta">Licence: ours</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-card" href="../solutions/turnkey.html">
+                      <span class="code">02 / TK</span>
+                      <span class="mega-card__title">Turnkey <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                      <span class="mega-card__desc">Your licence, our full platform. You own the brand, data and payment setup.</span>
+                      <span class="mega-card__meta">Licence: yours</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-card" href="../solutions/game-api.html" aria-current="page">
+                      <span class="code">03 / API</span>
+                      <span class="mega-card__title">Game API <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                      <span class="mega-card__desc">Add our full provider catalogue to the site you already run.</span>
+                      <span class="mega-card__meta">One integration</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mega__aside">
+                <a class="mega-feature" href="../solutions/compare.html">
+                  <svg class="mega-feature__art" viewBox="0 0 240 110" aria-hidden="true">
+                    <g class="art-orbit">
+                      <ellipse class="art-line" cx="120" cy="55" rx="34" ry="14"/>
+                      <ellipse class="art-line" cx="120" cy="55" rx="70" ry="28"/>
+                      <ellipse class="art-line" cx="120" cy="55" rx="108" ry="44"/>
+                      <circle class="art-node" cx="149.4" cy="48" r="3"/>
+                      <circle class="art-node" cx="70.5" cy="74.8" r="3"/>
+                      <circle class="art-node" cx="215.4" cy="34.3" r="3"/>
+                    </g>
+                    <path class="art-gold" d="M120 40c.8 7.8 7.2 14.2 15 15-7.8.8-14.2 7.2-15 15-.8-7.8-7.2-14.2-15-15 7.8-.8 14.2-7.2 15-15Z"/>
+                  </svg>
+                  <span class="mega-feature__title">Not sure which fits?</span>
+                  <span class="mega-feature__desc">Compare licence, launch time, data ownership and pricing side by side. Or answer 3 questions and get a recommendation.</span>
+                  <span class="mega-feature__cta">Compare models <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Platform mega menu -->
+        <li class="nav-item" data-mega>
+          <button class="nav-link nav-trigger" type="button" aria-expanded="false" aria-controls="mega-platform" data-section="platform">
+            Platform
+            <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg>
+          </button>
+          <div class="mega" id="mega-platform">
+            <div class="container mega__inner">
+              <div class="mega__main">
+                <p class="mega__label">Five layers, one in-house stack</p>
+                <ul class="mega-rows" role="list">
+                  <li>
+                    <a class="mega-row" href="../platform/frontend.html">
+                      <span class="code">01</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Front-End &amp; Apps</span><span class="mega-row__desc">Branded web, PWA and Android apps with your own skin.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/back-office.html">
+                      <span class="code">02</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Back Office &amp; Agents</span><span class="mega-row__desc">Players, risk, reports and multi-level agent trees.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/payments.html">
+                      <span class="code">03</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Payments</span><span class="mega-row__desc">Local e-wallets, instant bank rails and crypto in one cashier.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/growth.html">
+                      <span class="code">04</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Operations &amp; Growth</span><span class="mega-row__desc">CRM, bonuses, segments and BI on live data.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/infrastructure.html">
+                      <span class="code">05</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Infrastructure &amp; Security</span><span class="mega-row__desc">DDoS scrubbing, edge CDN and multi-region failover.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mega__aside">
+                <a class="mega-feature" href="../platform/index.html">
+                  <svg class="mega-feature__art" viewBox="0 0 240 110" aria-hidden="true">
+                    <path class="art-plate" style="--i:0" d="M120 70l70 16-70 16-70-16Z"/>
+                    <path class="art-plate" style="--i:1" d="M120 56l70 16-70 16-70-16Z"/>
+                    <path class="art-plate" style="--i:2" d="M120 42l70 16-70 16-70-16Z"/>
+                    <path class="art-plate" style="--i:3" d="M120 28l70 16-70 16-70-16Z"/>
+                    <path class="art-plate art-plate--top" style="--i:4" d="M120 14l70 16-70 16-70-16Z"/>
+                  </svg>
+                  <span class="mega-feature__title">Built in-house, end to end</span>
+                  <span class="mega-feature__desc">See how the five layers fit together, from player apps down to the servers.</span>
+                  <span class="mega-feature__cta">Platform overview <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="../games.html">Games</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn--telegram" href="https://t.me/[[TELEGRAM_HANDLE]]" aria-label="Chat on Telegram">
+        <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg>
+        <span class="btn__label">Telegram</span>
+      </a>
+      <a class="btn btn--primary" href="../contact.html">Book a demo</a>
+    </div>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu" data-drawer-toggle>
+      <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-menu"/></svg>
+    </button>
+    <a class="btn btn--secondary nav-fallback" href="#site-footer">Menu</a>
+  </div>
+</header>
+
+<!-- Mobile drawer (< 900px). Kept outside <header> so its fixed position isn't trapped by the header's backdrop-filter. -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+  <div class="drawer__head">
+    <a class="logo" href="../index.html" aria-label="Star Gaming Tech home">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <ellipse cx="16" cy="16" rx="14" ry="6.5" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"/>
+        <path fill="currentColor" d="M16 5.5c.7 5.2 5.3 9.8 10.5 10.5-5.2.7-9.8 5.3-10.5 10.5-.7-5.2-5.3-9.8-10.5-10.5 5.2-.7 9.8-5.3 10.5-10.5Z"/>
+        <circle fill="currentColor" cx="23.5" cy="7.3" r="1.6"/>
+      </svg>
+      <span class="logo__word">Star Gaming <span>Tech</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Close menu" data-drawer-close>
+      <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-close"/></svg>
+    </button>
+  </div>
+
+  <nav class="drawer__body" aria-label="Main">
+    <details class="drawer__group" name="drawer-menu">
+      <summary>Solutions <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg></summary>
+      <ul class="drawer__sub" role="list">
+        <li><a class="drawer__sublink" href="../solutions/white-label.html"><span class="code">01</span><span class="drawer__subtext"><span class="drawer__subtitle">White Label</span><span class="drawer__subdesc">Our licence, fastest launch</span></span></a></li>
+        <li><a class="drawer__sublink" href="../solutions/turnkey.html"><span class="code">02</span><span class="drawer__subtext"><span class="drawer__subtitle">Turnkey</span><span class="drawer__subdesc">Your licence, our full platform</span></span></a></li>
+        <li><a class="drawer__sublink" href="../solutions/game-api.html" aria-current="page"><span class="code">03</span><span class="drawer__subtext"><span class="drawer__subtitle">Game API</span><span class="drawer__subdesc">Add games to your existing site</span></span></a></li>
+        <li><a class="drawer__sublink" href="../solutions/compare.html"><span class="code">04</span><span class="drawer__subtext"><span class="drawer__subtitle">Compare models</span><span class="drawer__subdesc">Side by side, plus a 3-question picker</span></span></a></li>
+      </ul>
+    </details>
+
+    <details class="drawer__group" name="drawer-menu">
+      <summary>Platform <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg></summary>
+      <ul class="drawer__sub" role="list">
+        <li><a class="drawer__sublink" href="../platform/index.html"><span class="code">00</span><span class="drawer__subtext"><span class="drawer__subtitle">Platform overview</span><span class="drawer__subdesc">How the five layers fit together</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/frontend.html"><span class="code">01</span><span class="drawer__subtext"><span class="drawer__subtitle">Front-End &amp; Apps</span><span class="drawer__subdesc">Branded web and mobile sites</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/back-office.html"><span class="code">02</span><span class="drawer__subtext"><span class="drawer__subtitle">Back Office &amp; Agents</span><span class="drawer__subdesc">Players, risk, reports, agents</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/payments.html"><span class="code">03</span><span class="drawer__subtext"><span class="drawer__subtitle">Payments</span><span class="drawer__subdesc">Local methods and crypto</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/growth.html"><span class="code">04</span><span class="drawer__subtext"><span class="drawer__subtitle">Operations &amp; Growth</span><span class="drawer__subdesc">CRM, bonuses and BI</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/infrastructure.html"><span class="code">05</span><span class="drawer__subtext"><span class="drawer__subtitle">Infrastructure &amp; Security</span><span class="drawer__subdesc">DDoS protection, CDN, failover</span></span></a></li>
+      </ul>
+    </details>
+
+    <a class="drawer__link" href="../games.html">Games</a>
+    <a class="drawer__link" href="../about.html">About</a>
+    <a class="drawer__link" href="../contact.html">Contact</a>
+  </nav>
+
+  <div class="drawer__cta">
+    <a class="btn btn--telegram btn--lg" href="https://t.me/[[TELEGRAM_HANDLE]]">
+      <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg>
+      Telegram
+    </a>
+    <a class="btn btn--primary btn--lg" href="../contact.html">Book a demo</a>
+  </div>
+</div>
+<!-- /partial:header -->
+
+<main id="main" class="site-main">
+  <div class="guides" aria-hidden="true"></div>
+
+  <!-- ==================================================================
+       01 · HERO — copy left, API topology schematic right
+       ================================================================== -->
+  <section class="sol-hero" aria-labelledby="page-title">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li>Solutions</li>
+          <li><span aria-current="page">Game API</span></li>
+        </ol>
+      </nav>
+
+      <div class="grid sol-hero__grid">
+        <div class="col-6 sol-hero__copy">
+          <p class="section-index">Model C · Game API</p>
+          <h1 class="sol-hero__title" id="page-title">Our whole catalogue. One wallet API.</h1>
+          <p class="lead sol-hero__lead">Game API adds every provider on our platform to the casino or sportsbook you already run. You build one seamless-wallet integration; we handle provider contracts, aggregation and uptime.</p>
+          <dl class="facts">
+            <div><dt>Integration</dt><dd data-slot="API_WEEKS">1–3 weeks<small>sandbox to live</small></dd></div>
+            <div><dt>Licence</dt><dd>Yours<small>content checked against it</small></dd></div>
+            <div><dt>Pricing</dt><dd>GGR share<small>pay as players play</small></dd></div>
+          </dl>
+          <div class="sol-hero__ctas">
+            <a class="btn btn--primary btn--lg" href="../contact.html?model=api">Get sandbox access <svg class="icon icon--arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></a>
+            <a class="btn btn--secondary btn--lg" href="compare.html">Compare models</a>
+          </div>
+        </div>
+
+        <div class="col-6 topo" data-topo data-dir="out">
+          <svg class="topo__svg" viewBox="0 0 560 500" role="img" aria-labelledby="topo-title">
+            <title id="topo-title">Integration topology: your platform connects through one wallet API to the Star Gaming Tech aggregator, which routes to seven provider categories: live casino, slots, sports, lottery, fishing, esports and card.</title>
+            <g aria-hidden="true">
+              <!-- column headings + guides -->
+              <text class="topo__col" x="16" y="28">OPERATOR</text>
+              <text class="topo__col" x="312" y="28" text-anchor="middle">SGT AGGREGATOR</text>
+              <text class="topo__col" x="544" y="28" text-anchor="end">PROVIDERS · 80+</text>
+              <line class="topo__axis" x1="16" y1="40" x2="544" y2="40"/>
+              <line class="topo__axis" x1="312" y1="48" x2="312" y2="196"/>
+              <line class="topo__axis" x1="312" y1="304" x2="312" y2="480"/>
+
+              <!-- operator -->
+              <rect class="topo__box" x="16" y="190" width="136" height="120" rx="2"/>
+              <text class="topo__title" x="32" y="220">Your platform</text>
+              <text class="topo__row" x="32" y="250">PLAYERS</text>
+              <text class="topo__row" x="32" y="272">CASHIER</text>
+              <text class="topo__row" x="32" y="294">WALLET</text>
+              <circle class="topo__port" cx="152" cy="250" r="3"/>
+
+              <!-- trunk: the one wallet API -->
+              <g class="topo__trunk">
+                <path class="topo__wire" d="M152 250H276"/>
+                <path class="topo__flow" d="M152 250H276"/>
+              </g>
+              <text class="topo__wire-label" x="212" y="238">WALLET API</text>
+              <text class="topo__wire-sub" x="212" y="270">HTTPS · HMAC</text>
+
+              <!-- routes to provider categories -->
+              <g data-cat="live"><path class="topo__wire" d="M348 250C408 250 408 70 448 70"/><path class="topo__flow" d="M348 250C408 250 408 70 448 70"/><circle class="topo__cat-dot" cx="452" cy="70" r="4"/><text class="topo__cat-label" x="464" y="74">LIVE CASINO</text></g>
+              <g data-cat="slots"><path class="topo__wire" d="M348 250C408 250 408 130 448 130"/><path class="topo__flow" d="M348 250C408 250 408 130 448 130"/><circle class="topo__cat-dot" cx="452" cy="130" r="4"/><text class="topo__cat-label" x="464" y="134">SLOTS</text></g>
+              <g data-cat="sports"><path class="topo__wire" d="M348 250C408 250 408 190 448 190"/><path class="topo__flow" d="M348 250C408 250 408 190 448 190"/><circle class="topo__cat-dot" cx="452" cy="190" r="4"/><text class="topo__cat-label" x="464" y="194">SPORTS</text></g>
+              <g data-cat="lottery"><path class="topo__wire" d="M348 250H448"/><path class="topo__flow" d="M348 250H448"/><circle class="topo__cat-dot" cx="452" cy="250" r="4"/><text class="topo__cat-label" x="464" y="254">LOTTERY</text></g>
+              <g data-cat="fishing"><path class="topo__wire" d="M348 250C408 250 408 310 448 310"/><path class="topo__flow" d="M348 250C408 250 408 310 448 310"/><circle class="topo__cat-dot" cx="452" cy="310" r="4"/><text class="topo__cat-label" x="464" y="314">FISHING</text></g>
+              <g data-cat="esports"><path class="topo__wire" d="M348 250C408 250 408 370 448 370"/><path class="topo__flow" d="M348 250C408 250 408 370 448 370"/><circle class="topo__cat-dot" cx="452" cy="370" r="4"/><text class="topo__cat-label" x="464" y="374">ESPORTS</text></g>
+              <g data-cat="card"><path class="topo__wire" d="M348 250C408 250 408 430 448 430"/><path class="topo__flow" d="M348 250C408 250 408 430 448 430"/><circle class="topo__cat-dot" cx="452" cy="430" r="4"/><text class="topo__cat-label" x="464" y="434">CARD</text></g>
+
+              <!-- hub -->
+              <circle class="topo__hub-ring" cx="312" cy="250" r="46"/>
+              <circle class="topo__hub" cx="312" cy="250" r="36"/>
+              <path class="topo__core" d="M272 250c1.1 10.6 9.4 18.9 20 20-10.6 1.1-18.9 9.4-20 20-1.1-10.6-9.4-18.9-20-20 10.6-1.1 18.9-9.4 20-20Z" transform="translate(40 -20)"/>
+              <text class="topo__wire-sub" x="312" y="318">ROUTE · AUTH · RECON</text>
+            </g>
+          </svg>
+
+          <div class="topo__controls seg-tabs" role="tablist" aria-label="Wallet API calls">
+            <button class="seg-tab" type="button" role="tab" id="ct-launch" aria-controls="cr-launch" aria-selected="true" data-dir="out" data-route="slots">Launch</button>
+            <button class="seg-tab" type="button" role="tab" id="ct-balance" aria-controls="cr-balance" aria-selected="false" tabindex="-1" data-dir="in" data-route="">Balance</button>
+            <button class="seg-tab" type="button" role="tab" id="ct-debit" aria-controls="cr-debit" aria-selected="false" tabindex="-1" data-dir="in" data-route="live">Debit</button>
+            <button class="seg-tab" type="button" role="tab" id="ct-credit" aria-controls="cr-credit" aria-selected="false" tabindex="-1" data-dir="in" data-route="sports">Credit</button>
+            <button class="seg-tab" type="button" role="tab" id="ct-rollback" aria-controls="cr-rollback" aria-selected="false" tabindex="-1" data-dir="in" data-route="fishing">Rollback</button>
+          </div>
+
+          <div class="topo__readout swap">
+            <div class="swap__panel is-active" id="cr-launch" role="tabpanel" aria-labelledby="ct-launch">
+              <p class="readout__head"><span><b>CALL 01</b> / Launch</span><span class="readout__status readout__status--you">● You → SGT</span></p>
+              <dl class="kv">
+                <div><dt>Endpoint</dt><dd><code>POST /v2/games/launch</code></dd></div>
+                <div><dt>Returns</dt><dd>Signed game URL + session token</dd></div>
+                <div><dt>Example</dt><dd>Player opens a slot from your lobby</dd></div>
+              </dl>
+            </div>
+            <div class="swap__panel" id="cr-balance" role="tabpanel" aria-labelledby="ct-balance">
+              <p class="readout__head"><span><b>CALL 02</b> / Balance</span><span class="readout__status">● SGT → your wallet</span></p>
+              <dl class="kv">
+                <div><dt>Endpoint</dt><dd><code>POST /wallet/balance</code></dd></div>
+                <div><dt>Returns</dt><dd>Balance and currency, in minor units</dd></div>
+                <div><dt>Target</dt><dd>Your reply in &lt; 200 ms p95</dd></div>
+              </dl>
+            </div>
+            <div class="swap__panel" id="cr-debit" role="tabpanel" aria-labelledby="ct-debit">
+              <p class="readout__head"><span><b>CALL 03</b> / Debit</span><span class="readout__status">● SGT → your wallet</span></p>
+              <dl class="kv">
+                <div><dt>Endpoint</dt><dd><code>POST /wallet/debit</code></dd></div>
+                <div><dt>Idempotency</dt><dd><code>round_id</code> + <code>tx_id</code></dd></div>
+                <div><dt>Example</dt><dd>A 20.00 bet on live baccarat</dd></div>
+              </dl>
+            </div>
+            <div class="swap__panel" id="cr-credit" role="tabpanel" aria-labelledby="ct-credit">
+              <p class="readout__head"><span><b>CALL 04</b> / Credit</span><span class="readout__status">● SGT → your wallet</span></p>
+              <dl class="kv">
+                <div><dt>Endpoint</dt><dd><code>POST /wallet/credit</code></dd></div>
+                <div><dt>Idempotency</dt><dd><code>round_id</code> + <code>tx_id</code></dd></div>
+                <div><dt>Example</dt><dd>A sports bet settles as a win</dd></div>
+              </dl>
+            </div>
+            <div class="swap__panel" id="cr-rollback" role="tabpanel" aria-labelledby="ct-rollback">
+              <p class="readout__head"><span><b>CALL 05</b> / Rollback</span><span class="readout__status">● SGT → your wallet</span></p>
+              <dl class="kv">
+                <div><dt>Endpoint</dt><dd><code>POST /wallet/rollback</code></dd></div>
+                <div><dt>When</dt><dd>A round fails after the debit</dd></div>
+                <div><dt>Retries</dt><dd>Until acknowledged, then reconciled daily</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       02 · WHO IT'S FOR
+       ================================================================== -->
+  <!-- Layout grammar: STICKY SPLIT — pinned heading left, ruled profiles right -->
+  <section class="section wl-who" aria-labelledby="who-title">
+    <div class="container grid">
+      <header class="wl-who__head">
+        <p class="section-index">Who it's for</p>
+        <h2 class="wl-who__title" id="who-title">For platforms that need content, not another platform.</h2>
+        <p class="wl-who__aside">Game API fits when your site, players and cashier already work, and what's missing is breadth of games.</p>
+      </header>
+
+      <ol class="wl-profiles" role="list">
+        <li class="wl-profile">
+          <span class="wl-profile__id" aria-hidden="true">P1</span>
+          <div class="wl-profile__body">
+            <p class="code">Casino operator</p>
+            <h3 class="wl-profile__title">Casinos with a thin lobby</h3>
+            <p class="wl-profile__text">Your casino runs well but players churn for games you don't carry. You want the full catalogue without signing and integrating dozens of studios yourself.</p>
+            <dl class="wl-profile__spec">
+              <div><dt>Starts with</dt><dd>Live site, wallet</dd></div>
+              <div><dt>Needs most</dt><dd>Catalogue breadth</dd></div>
+            </dl>
+          </div>
+        </li>
+        <li class="wl-profile">
+          <span class="wl-profile__id" aria-hidden="true">P2</span>
+          <div class="wl-profile__body">
+            <p class="code">Sportsbook</p>
+            <h3 class="wl-profile__title">Sportsbooks adding casino</h3>
+            <p class="wl-profile__text">Your players already bet on sport. You want live casino, slots and crash games under the same wallet, so a win on Saturday can stay on your site.</p>
+            <dl class="wl-profile__spec">
+              <div><dt>Starts with</dt><dd>Sportsbook, players</dd></div>
+              <div><dt>Needs most</dt><dd>Cross-sell content</dd></div>
+            </dl>
+          </div>
+        </li>
+        <li class="wl-profile">
+          <span class="wl-profile__id" aria-hidden="true">P3</span>
+          <div class="wl-profile__body">
+            <p class="code">Platform vendor</p>
+            <h3 class="wl-profile__title">B2B platforms serving operators</h3>
+            <p class="wl-profile__text">You sell a platform to operators and need a content layer you can switch on per client, with per-client reporting and one integration to maintain.</p>
+            <dl class="wl-profile__spec">
+              <div><dt>Starts with</dt><dd>Your own platform</dd></div>
+              <div><dt>Needs most</dt><dd>Per-client content</dd></div>
+            </dl>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       03 · WHAT'S INCLUDED
+       ================================================================== -->
+  <!-- Layout grammar: FULL-BLEED BAND — raised band, tally strip, grouped manifest -->
+  <section class="wl-incl" aria-labelledby="incl-title">
+    <div class="container">
+      <p class="section-index">What's included</p>
+      <div class="grid wl-incl__head">
+        <div class="wl-incl__copy">
+          <h2 class="wl-incl__title" id="incl-title">Everything behind one endpoint.</h2>
+          <p class="wl-incl__text">One contract and one integration replace a separate deal, wallet and test cycle with every studio.</p>
+        </div>
+        <dl class="wl-tally">
+          <div><dt>APIs to build</dt><dd>1</dd></div>
+          <div><dt>Wallet endpoints</dt><dd>4</dd></div>
+          <div><dt>Providers</dt><dd data-slot="PROVIDER_COUNT"><span data-count="80" data-from="0" data-decimals="0">80</span>+</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="wl-manifest-wrap">
+      <div class="container">
+        <div class="wl-manifest">
+          <div class="wl-manifest__group">
+            <h3 class="wl-manifest__label"><span>A · Wallet API</span><span class="code">01–04</span></h3>
+            <ol class="wl-manifest__list" role="list">
+              <li><span class="code">01</span><span><b>Seamless wallet</b>Balances stay in your system; we call you.</span></li>
+              <li><span class="code">02</span><span><b>Transfer wallet option</b>For platforms that can't expose a live wallet.</span></li>
+              <li><span class="code">03</span><span><b>Idempotent rounds</b>Every call keyed by round and transaction ID.</span></li>
+              <li><span class="code">04</span><span><b>Signed requests</b>HMAC on every call, IP allow-listing.</span></li>
+            </ol>
+          </div>
+          <div class="wl-manifest__group">
+            <h3 class="wl-manifest__label"><span>B · Content</span><span class="code">05–08</span></h3>
+            <ol class="wl-manifest__list" role="list">
+              <li><span class="code">05</span><span><b>Full catalogue</b>Every provider on the platform, one feed.</span></li>
+              <li><span class="code">06</span><span><b>Unified game feed</b>Metadata, thumbnails, RTP and categories.</span></li>
+              <li><span class="code">07</span><span><b>Per-market toggles</b>Switch providers on or off by country.</span></li>
+              <li><span class="code">08</span><span><b>New releases</b>Listed automatically, opt in or out.</span></li>
+            </ol>
+          </div>
+          <div class="wl-manifest__group">
+            <h3 class="wl-manifest__label"><span>C · Run by us</span><span class="code">09–12</span></h3>
+            <ol class="wl-manifest__list" role="list">
+              <li><span class="code">09</span><span><b>Provider contracts</b>Negotiated, renewed and certified for you.</span></li>
+              <li><span class="code">10</span><span><b>Uptime and failover</b><span data-slot="UPTIME">99.95%</span> target, multi-region.</span></li>
+              <li><span class="code">11</span><span><b>Reconciliation</b>Daily round reports per provider.</span></li>
+              <li><span class="code">12</span><span><b>Integration support</b>A shared channel with our engineers, 24/7.</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       04 · YOU CONTROL vs WE HANDLE
+       ================================================================== -->
+  <!-- Layout grammar: HAIRLINE DATA MATRIX — filterable responsibility table -->
+  <section class="section" aria-labelledby="resp-title">
+    <div class="container">
+      <header class="grid section-head">
+        <p class="section-index">Responsibilities</p>
+        <h2 class="section-head__title" id="resp-title">Your platform stays yours. We run the content layer.</h2>
+        <p class="section-head__aside">You keep the site, players and money. We own everything between your wallet and the studios. Filter by owner to see each side.</p>
+      </header>
+
+      <div class="resp-toolbar">
+        <div class="seg" role="group" aria-label="Filter by owner">
+          <button type="button" data-resp-filter="all" aria-pressed="true">All<span>10</span></button>
+          <button type="button" data-resp-filter="operator" aria-pressed="false">Operator<span>7</span></button>
+          <button type="button" data-resp-filter="sgt" aria-pressed="false">SGT<span>7</span></button>
+        </div>
+        <p class="resp-count" data-resp-count aria-live="polite">Showing 10 of 10 areas</p>
+      </div>
+
+      <table class="resp" data-resp data-filter="all">
+        <caption class="visually-hidden">Who is responsible for each area under Game API</caption>
+        <thead>
+          <tr><th scope="col">Area</th><th scope="col" class="col-op"><b>You control</b> · Operator</th><th scope="col" class="col-sgt"><b>We handle</b> · SGT</th></tr>
+        </thead>
+        <tbody>
+          <tr data-owner="operator"><th scope="row"><span class="code">01<span class="owner-tag">You</span></span>Platform and site</th><td class="col-op" data-label="You">Your site, apps and lobby UX, exactly as they are.</td><td class="col-sgt is-none" data-label="SGT">—</td></tr>
+          <tr data-owner="operator"><th scope="row"><span class="code">02<span class="owner-tag">You</span></span>Players and KYC</th><td class="col-op" data-label="You">Registration, identity checks, limits and support.</td><td class="col-sgt is-none" data-label="SGT">—</td></tr>
+          <tr data-owner="operator"><th scope="row"><span class="code">03<span class="owner-tag">You</span></span>Payments and cashier</th><td class="col-op" data-label="You">Deposits, withdrawals and every payment relationship.</td><td class="col-sgt is-none" data-label="SGT">—</td></tr>
+          <tr data-owner="shared"><th scope="row"><span class="code">04<span class="owner-tag">Shared</span></span>Wallet and balances</th><td class="col-op" data-label="You">Hold balances; implement balance, debit, credit and rollback.</td><td class="col-sgt" data-label="SGT">Signed, idempotent calls to your wallet on every round.</td></tr>
+          <tr data-owner="shared"><th scope="row"><span class="code">05<span class="owner-tag">Shared</span></span>Lobby and game selection</th><td class="col-op" data-label="You">Choose games, order and featured slots per market.</td><td class="col-sgt" data-label="SGT">One feed with metadata, thumbnails and categories.</td></tr>
+          <tr data-owner="sgt"><th scope="row"><span class="code">06<span class="owner-tag">SGT</span></span>Provider contracts</th><td class="col-op is-none" data-label="You">—</td><td class="col-sgt" data-label="SGT">Negotiation, renewals and certificates per jurisdiction.</td></tr>
+          <tr data-owner="sgt"><th scope="row"><span class="code">07<span class="owner-tag">SGT</span></span>Aggregation and routing</th><td class="col-op is-none" data-label="You">—</td><td class="col-sgt" data-label="SGT">Session handling, routing and provider health checks.</td></tr>
+          <tr data-owner="shared"><th scope="row"><span class="code">08<span class="owner-tag">Shared</span></span>Reconciliation</th><td class="col-op" data-label="You">Match rounds against your own ledger.</td><td class="col-sgt" data-label="SGT">Daily round reports per provider, with discrepancies flagged.</td></tr>
+          <tr data-owner="shared"><th scope="row"><span class="code">09<span class="owner-tag">Shared</span></span>Licence and compliance</th><td class="col-op" data-label="You">Hold the licence that covers the games you offer.</td><td class="col-sgt" data-label="SGT">Provider certification packs for your jurisdiction.</td></tr>
+          <tr data-owner="sgt"><th scope="row"><span class="code">10<span class="owner-tag">SGT</span></span>Uptime and monitoring</th><td class="col-op is-none" data-label="You">—</td><td class="col-sgt" data-label="SGT">Multi-region hosting, failover, status page and on-call.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       05 · INTEGRATION TIMELINE (Gantt, 3 weeks)
+       ================================================================== -->
+  <!-- Layout grammar: INTERACTIVE EXPLORER — scrubbable Gantt + phase detail -->
+  <section class="section" aria-labelledby="plan-title" style="padding-top: 0;">
+    <div class="container">
+      <header class="grid section-head">
+        <p class="section-index">Integration plan</p>
+        <h2 class="section-head__title" id="plan-title">Sandbox to live in three weeks.</h2>
+        <p class="section-head__aside">A typical seamless-wallet integration. Your engineers own the wallet work; ours own everything around it. Select a phase for the checklist.</p>
+      </header>
+
+      <div class="gantt" data-gantt style="--weeks: 3; --days: 15;">
+        <div class="gantt__head" aria-hidden="true">
+          <span class="gantt__axis-label">Phase</span>
+          <div class="gantt__weeks">
+            <span>W1<small>D1–5</small></span><span>W2<small>D6–10</small></span><span>W3<small>D11–15</small></span>
+          </div>
+        </div>
+        <div class="gantt__body" role="tablist" aria-label="Integration phases" aria-orientation="vertical">
+          <div class="gantt__row" role="presentation">
+            <span class="gantt__label" aria-hidden="true"><span class="code">01</span>Sandbox</span>
+            <div class="gantt__track" role="presentation">
+              <button class="gantt__bar" type="button" role="tab" id="pt-sandbox" aria-controls="ph-sandbox" aria-selected="true" style="--s:1;--e:4"><span class="code">01</span><span class="gantt__bar-text">Sandbox</span><small>D1–D3</small></button>
+            </div>
+          </div>
+          <div class="gantt__row" role="presentation">
+            <span class="gantt__label" aria-hidden="true"><span class="code">02</span>Wallet API</span>
+            <div class="gantt__track" role="presentation">
+              <button class="gantt__bar" type="button" role="tab" id="pt-wallet" aria-controls="ph-wallet" aria-selected="false" tabindex="-1" style="--s:3;--e:11"><span class="code">02</span><span class="gantt__bar-text">Wallet API</span><small>D3–D10</small></button>
+            </div>
+          </div>
+          <div class="gantt__row" role="presentation">
+            <span class="gantt__label" aria-hidden="true"><span class="code">03</span>QA</span>
+            <div class="gantt__track" role="presentation">
+              <button class="gantt__bar" type="button" role="tab" id="pt-qa" aria-controls="ph-qa" aria-selected="false" tabindex="-1" style="--s:9;--e:14"><span class="code">03</span><span class="gantt__bar-text">QA</span><small>D9–D13</small></button>
+            </div>
+          </div>
+          <div class="gantt__row" role="presentation">
+            <span class="gantt__label" aria-hidden="true"><span class="code">04</span>Live</span>
+            <div class="gantt__track" role="presentation">
+              <button class="gantt__bar gantt__bar--milestone" type="button" role="tab" id="pt-live" aria-controls="ph-live" aria-selected="false" tabindex="-1" style="--s:14;--e:16"><span class="code">04</span><span class="visually-hidden">Live, days 14 to 15</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gantt-detail swap">
+        <div class="swap__panel is-active" id="ph-sandbox" role="tabpanel" aria-labelledby="pt-sandbox">
+          <div class="grid phase">
+            <div class="phase__meta">
+              <span class="code">Phase 01 / 04</span>
+              <h3 class="h3">Sandbox</h3>
+              <dl class="kv">
+                <div><dt>Window</dt><dd>D1–D3</dd></div>
+                <div><dt>Owner</dt><dd>SGT</dd></div>
+                <div><dt>Exit</dt><dd>First game launched in sandbox</dd></div>
+              </dl>
+            </div>
+            <ol class="phase__list deliverables">
+              <li>Sandbox API keys and test lobby issued<span class="owner-tag">SGT</span></li>
+              <li>API reference and request collection shared<span class="owner-tag">SGT</span></li>
+              <li>IP allow-list and callback URLs registered<span class="owner-tag">You</span></li>
+              <li>Currencies, markets and providers agreed<span class="owner-tag">Joint</span></li>
+            </ol>
+          </div>
+        </div>
+        <div class="swap__panel" id="ph-wallet" role="tabpanel" aria-labelledby="pt-wallet">
+          <div class="grid phase">
+            <div class="phase__meta">
+              <span class="code">Phase 02 / 04</span>
+              <h3 class="h3">Wallet API</h3>
+              <dl class="kv">
+                <div><dt>Window</dt><dd>D3–D10</dd></div>
+                <div><dt>Owner</dt><dd>You, with our engineers</dd></div>
+                <div><dt>Exit</dt><dd>All four endpoints responding</dd></div>
+              </dl>
+            </div>
+            <ol class="phase__list deliverables">
+              <li>Balance, debit, credit and rollback endpoints built<span class="owner-tag">You</span></li>
+              <li>HMAC signature checks and idempotency keys<span class="owner-tag">You</span></li>
+              <li>Game launch wired into your lobby<span class="owner-tag">Joint</span></li>
+              <li>Error codes and timeouts mapped<span class="owner-tag">Joint</span></li>
+            </ol>
+          </div>
+        </div>
+        <div class="swap__panel" id="ph-qa" role="tabpanel" aria-labelledby="pt-qa">
+          <div class="grid phase">
+            <div class="phase__meta">
+              <span class="code">Phase 03 / 04</span>
+              <h3 class="h3">QA</h3>
+              <dl class="kv">
+                <div><dt>Window</dt><dd>D9–D13</dd></div>
+                <div><dt>Owner</dt><dd>Joint</dd></div>
+                <div><dt>Exit</dt><dd>Test suite passed, go-live approved</dd></div>
+              </dl>
+            </div>
+            <ol class="phase__list deliverables">
+              <li>Automated wallet test suite passed, including edge cases<span class="owner-tag">Joint</span></li>
+              <li>Spot checks across every provider category<span class="owner-tag">SGT</span></li>
+              <li>Load test at your expected peak<span class="owner-tag">SGT</span></li>
+              <li>First reconciliation report reviewed<span class="owner-tag">You</span></li>
+            </ol>
+          </div>
+        </div>
+        <div class="swap__panel" id="ph-live" role="tabpanel" aria-labelledby="pt-live">
+          <div class="grid phase">
+            <div class="phase__meta">
+              <span class="code">Phase 04 / 04</span>
+              <h3 class="h3">Live</h3>
+              <dl class="kv">
+                <div><dt>Window</dt><dd>D14–D15</dd></div>
+                <div><dt>Owner</dt><dd>SGT</dd></div>
+                <div><dt>Exit</dt><dd>First real round settled</dd></div>
+              </dl>
+            </div>
+            <ol class="phase__list deliverables">
+              <li>Production keys issued<span class="owner-tag">SGT</span></li>
+              <li>Providers switched on per market<span class="owner-tag">SGT</span></li>
+              <li>Monitoring, alerts and on-call handover<span class="owner-tag">SGT</span></li>
+              <li>Daily check-ins through week one<span class="owner-tag">Joint</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <p class="gantt-note">D = working day. Integrations run 1–3 weeks; the fastest have a wallet that already speaks seamless-wallet calls.</p>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       06 · PRICING
+       ================================================================== -->
+  <!-- Layout grammar: ASYMMETRIC EDITORIAL — 5/7 split, fee ledger + formula -->
+  <section class="section" aria-labelledby="price-title" style="padding-top: 0;">
+    <div class="container">
+      <div class="grid section-head">
+        <p class="section-index">Pricing</p>
+      </div>
+      <div class="grid" style="row-gap: var(--space-6);">
+        <div class="col-5">
+          <h2 id="price-title">How pricing works.</h2>
+          <p class="muted" style="margin-top: var(--space-4); max-width: 40ch;">You pay a share of the GGR our content earns you. Rates depend on providers and volume; they come in a written proposal.</p>
+        </div>
+        <div class="col-7">
+          <dl class="fees">
+            <div><dt><span class="code">F1 · Monthly</span>Revenue share</dt><dd><strong>A percentage of GGR on our content</strong>Charged only on rounds played through the API. A quiet month costs less.</dd></div>
+            <div><dt><span class="code">F2 · One-time</span>Integration</dt><dd><strong>Standard integration support included</strong>Custom adapters, such as a transfer wallet or a legacy API, are quoted in the proposal.</dd></div>
+            <div><dt><span class="code">F3 · Monthly</span>Statement</dt><dd><strong>One invoice, itemised by provider</strong>Matches the daily reconciliation reports, so finance can tie out every line.</dd></div>
+          </dl>
+          <p class="formula"><b>monthly_invoice</b> = Σ <i>GGR_provider</i> × <i>rate_provider</i>   <span>// GGR = stakes − winnings</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       07 · RELATED PLATFORM LAYERS
+       ================================================================== -->
+  <!-- Layout grammar: HOVER-LINKED INDEX — full-width ruled link rows -->
+  <section class="section" aria-labelledby="rel-title" style="padding-top: 0;">
+    <div class="container">
+      <header class="grid section-head">
+        <p class="section-index">Related layers</p>
+        <h2 class="section-head__title" id="rel-title">The layers behind the API.</h2>
+        <p class="section-head__aside">Game API runs on the same in-house stack as our full platform. These three carry your traffic.</p>
+      </header>
+    </div>
+    <div class="container">
+      <ol class="wl-index" role="list">
+        <li class="wl-index__row">
+          <span class="code wl-index__code">05 · INF</span>
+          <h3 class="wl-index__title"><a href="../platform/infrastructure.html">Infrastructure &amp; Security</a></h3>
+          <p class="wl-index__desc">Multi-region hosting and failover behind every call.</p>
+          <ul class="wl-index__specs" role="list"><li>Always-on DDoS filtering</li><li>Automatic failover</li></ul>
+          <svg class="icon wl-index__arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+        </li>
+        <li class="wl-index__row">
+          <span class="code wl-index__code">02 · BO</span>
+          <h3 class="wl-index__title"><a href="../platform/back-office.html">Back Office &amp; Agents</a></h3>
+          <p class="wl-index__desc">Round history, reconciliation and provider reports.</p>
+          <ul class="wl-index__specs" role="list"><li>Real-time reports</li><li>CSV export</li></ul>
+          <svg class="icon wl-index__arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+        </li>
+        <li class="wl-index__row">
+          <span class="code wl-index__code">04 · GRW</span>
+          <h3 class="wl-index__title"><a href="../platform/growth.html">Operations &amp; Growth</a></h3>
+          <p class="wl-index__desc">BI on what your players play, by provider and game.</p>
+          <ul class="wl-index__specs" role="list"><li>Game performance</li><li>Provider mix</li></ul>
+          <svg class="icon wl-index__arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       08 · FAQ
+       ================================================================== -->
+  <!-- Layout grammar: STICKY SPLIT — pinned heading left, accordion right -->
+  <section class="section" aria-labelledby="faq-title" style="padding-top: 0;">
+    <div class="container">
+      <div class="grid section-head">
+        <p class="section-index">FAQ</p>
+      </div>
+      <div class="grid" style="row-gap: var(--space-6);">
+        <div class="faq-head">
+          <h2 id="faq-title" class="h-32">Game API questions.</h2>
+          <p class="muted" style="margin-top: var(--space-4);">Something else? <a href="https://t.me/[[TELEGRAM_HANDLE]]">Ask us on Telegram</a>.</p>
+        </div>
+        <div class="faq-list faq">
+          <details name="api-faq">
+            <summary><span class="code">Q1</span>Seamless wallet or transfer wallet?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p class="faq__answer">We recommend seamless: balances stay in your system and we call your wallet on every round, so players never move money between wallets. If your platform can't expose a live wallet, we support transfer mode instead.</p>
+          </details>
+          <details name="api-faq">
+            <summary><span class="code">Q2</span>What decides whether integration takes one week or three?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p class="faq__answer">Mostly your wallet. If it already handles idempotent debit and credit calls, a week is realistic. Building those endpoints from scratch, or adding new currencies, takes longer; we size it on the first call.</p>
+          </details>
+          <details name="api-faq">
+            <summary><span class="code">Q3</span>Do you support crypto balances?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p class="faq__answer">Yes, for providers that support them, including USDT. Where a provider only accepts fiat, we convert at round time and report both amounts so your reconciliation stays exact.</p>
+          </details>
+          <details name="api-faq">
+            <summary><span class="code">Q4</span>What happens when a provider goes down?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p class="faq__answer">Health checks catch it, the provider's games are hidden from your lobby feed automatically, and any open rounds are rolled back or settled once the provider recovers. You see the incident on our status page and in your channel.</p>
+          </details>
+          <details name="api-faq">
+            <summary><span class="code">Q5</span>Can I choose which providers and games appear?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p class="faq__answer">Yes. Switch providers on or off per market, hide individual games, and decide whether new releases appear automatically. You only receive content your licence covers.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       09 · CTA BAND
+       ================================================================== -->
+  <section class="cta-band" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="grid cta-band__grid">
+        <p class="section-index">Next step</p>
+        <div class="cta-band__copy">
+          <h2 class="cta-band__title" id="cta-title">Get sandbox keys this week.</h2>
+          <p class="cta-band__text">A 30-minute technical call with our integration team, then a sandbox you can launch games in the same day.</p>
+          <div class="cta-band__ctas">
+            <a class="btn btn--primary btn--lg" href="../contact.html?model=api">Get sandbox access <svg class="icon icon--arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></a>
+            <a class="btn btn--telegram btn--lg" href="https://t.me/[[TELEGRAM_HANDLE]]"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg>Chat on Telegram</a>
+          </div>
+        </div>
+        <div class="cta-band__aside">
+          <p class="cta-band__agenda-label">On the call</p>
+          <ol class="cta-band__agenda">
+            <li>Walk through the wallet API</li>
+            <li>Map your markets and providers</li>
+            <li>Agree the test plan and timeline</li>
+            <li>Issue your sandbox keys</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- partial:footer -->
+<footer class="site-footer" id="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="Footer">
+      <div>
+        <h2 class="footer-nav__title">Solutions</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../solutions/white-label.html">White Label</a></li>
+          <li><a href="../solutions/turnkey.html">Turnkey</a></li>
+          <li><a href="../solutions/game-api.html" aria-current="page">Game API &amp; Aggregation</a></li>
+          <li><a href="../solutions/compare.html">Compare models</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-nav__title">Platform</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../platform/index.html">Overview</a></li>
+          <li><a href="../platform/frontend.html">Front-End &amp; Apps</a></li>
+          <li><a href="../platform/back-office.html">Back Office &amp; Agents</a></li>
+          <li><a href="../platform/payments.html">Payments</a></li>
+          <li><a href="../platform/growth.html">Operations &amp; Growth</a></li>
+          <li><a href="../platform/infrastructure.html">Infrastructure &amp; Security</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-nav__title">Company</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-nav__title">Legal</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../legal/privacy.html">Privacy policy</a></li>
+          <li><a href="../legal/terms.html">Terms of use</a></li>
+          <li><a href="../legal/cookies.html">Cookie policy</a></li>
+          <li><a href="../legal/responsible-gaming.html">Responsible gaming</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="footer-brand">
+      <div class="footer-brand__lockup">
+        <a class="logo" href="../index.html" aria-label="Star Gaming Tech home">
+          <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <ellipse cx="16" cy="16" rx="14" ry="6.5" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"/>
+            <path fill="currentColor" d="M16 5.5c.7 5.2 5.3 9.8 10.5 10.5-5.2.7-9.8 5.3-10.5 10.5-.7-5.2-5.3-9.8-10.5-10.5 5.2-.7 9.8-5.3 10.5-10.5Z"/>
+            <circle fill="currentColor" cx="23.5" cy="7.3" r="1.6"/>
+          </svg>
+          <span class="logo__word">Star Gaming <span>Tech</span></span>
+        </a>
+        <p class="footer-brand__tagline">One in-house platform. Three ways to launch. Live fast, stay online.</p>
+      </div>
+      <ul class="social" role="list">
+        <li><a href="https://t.me/[[TELEGRAM_HANDLE]]" aria-label="Telegram"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg></a></li>
+        <li><a href="https://wa.me/[[WHATSAPP_NUMBER]]" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-whatsapp"/></svg></a></li>
+        <li><a href="mailto:[[EMAIL]]" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-mail"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/[[LINKEDIN_SLUG]]" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-linkedin"/></svg></a></li>
+      </ul>
+    </div>
+
+    <div class="footer-legal">
+      <p>&copy; 2026 Star Gaming Tech. All rights reserved.</p>
+      <p class="footer-rg">
+        <span class="age-badge" aria-hidden="true">18+</span>
+        <span>Star Gaming Tech supplies software to licensed operators and does not offer gambling to the public. Gambling is for adults 18+ (or the legal age where you live) only. Play responsibly. Read our <a href="../legal/responsible-gaming.html">responsible gaming statement</a>.</span>
+      </p>
+    </div>
+  </div>
+</footer>
+<!-- /partial:footer -->
+</body>
+</html>

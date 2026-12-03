@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- partial:head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070B1A">
+<meta name="color-scheme" content="dark">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="../assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/jetbrains-mono-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../assets/img/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/tokens.css?v=20261203.22">
+<link rel="stylesheet" href="../assets/css/base.css?v=20261203.22">
+<link rel="stylesheet" href="../assets/css/components.css?v=20261203.22">
+<link rel="stylesheet" href="../assets/css/pages.css?v=20261203.22">
+<script src="../assets/js/main.js?v=20261203.22" defer></script>
+<script src="../assets/js/vendor/lenis.min.js?v=1.3.30" defer></script>
+<script src="../assets/js/vendor/gsap.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/vendor/ScrollTrigger.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/vendor/SplitText.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/vendor/DrawSVGPlugin.min.js?v=3.15.1" defer></script>
+<script src="../assets/js/motion.js?v=20261203.22" defer></script>
+<!-- /partial:head -->
+<title>Back Office &amp; Agents: Players, Agents and Risk in One Console · Star Gaming Tech</title>
+<meta name="description" content="Real-time player management, a multi-tier agent network with live commission, risk and fraud flags, and role-based permissions with a full audit log.">
+<link rel="canonical" href="https://[[DOMAIN]]/platform/back-office.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Star Gaming Tech">
+<meta property="og:title" content="Back Office &amp; Agents · Star Gaming Tech platform">
+<meta property="og:description" content="Real-time player management, a multi-tier agent network with live commission, risk and fraud flags, and role-based permissions with a full audit log.">
+<meta property="og:url" content="https://[[DOMAIN]]/platform/back-office.html">
+<meta property="og:image" content="https://[[DOMAIN]]/assets/img/og/platform-back-office.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="page-layer page-layer--back-office">
+<!-- partial:header -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="logo" href="../index.html" aria-label="Star Gaming Tech home">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <ellipse cx="16" cy="16" rx="14" ry="6.5" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"/>
+        <path fill="currentColor" d="M16 5.5c.7 5.2 5.3 9.8 10.5 10.5-5.2.7-9.8 5.3-10.5 10.5-.7-5.2-5.3-9.8-10.5-10.5 5.2-.7 9.8-5.3 10.5-10.5Z"/>
+        <circle fill="currentColor" cx="23.5" cy="7.3" r="1.6"/>
+      </svg>
+      <span class="logo__word">Star Gaming <span>Tech</span></span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Main">
+      <ul class="primary-nav__list">
+
+        <!-- Solutions mega menu -->
+        <li class="nav-item" data-mega>
+          <button class="nav-link nav-trigger" type="button" aria-expanded="false" aria-controls="mega-solutions" data-section="solutions">
+            Solutions
+            <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg>
+          </button>
+          <div class="mega" id="mega-solutions">
+            <div class="container mega__inner">
+              <div class="mega__main">
+                <p class="mega__label">Three ways to launch</p>
+                <ul class="mega-cards" role="list">
+                  <li>
+                    <a class="mega-card" href="../solutions/white-label.html">
+                      <span class="code">01 / WL</span>
+                      <span class="mega-card__title">White Label <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                      <span class="mega-card__desc">Launch under our licence on our platform. The fastest way to market.</span>
+                      <span class="mega-card__meta">Licence: ours</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-card" href="../solutions/turnkey.html">
+                      <span class="code">02 / TK</span>
+                      <span class="mega-card__title">Turnkey <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                      <span class="mega-card__desc">Your licence, our full platform. You own the brand, data and payment setup.</span>
+                      <span class="mega-card__meta">Licence: yours</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-card" href="../solutions/game-api.html">
+                      <span class="code">03 / API</span>
+                      <span class="mega-card__title">Game API <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                      <span class="mega-card__desc">Add our full provider catalogue to the site you already run.</span>
+                      <span class="mega-card__meta">One integration</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mega__aside">
+                <a class="mega-feature" href="../solutions/compare.html">
+                  <svg class="mega-feature__art" viewBox="0 0 240 110" aria-hidden="true">
+                    <g class="art-orbit">
+                      <ellipse class="art-line" cx="120" cy="55" rx="34" ry="14"/>
+                      <ellipse class="art-line" cx="120" cy="55" rx="70" ry="28"/>
+                      <ellipse class="art-line" cx="120" cy="55" rx="108" ry="44"/>
+                      <circle class="art-node" cx="149.4" cy="48" r="3"/>
+                      <circle class="art-node" cx="70.5" cy="74.8" r="3"/>
+                      <circle class="art-node" cx="215.4" cy="34.3" r="3"/>
+                    </g>
+                    <path class="art-gold" d="M120 40c.8 7.8 7.2 14.2 15 15-7.8.8-14.2 7.2-15 15-.8-7.8-7.2-14.2-15-15 7.8-.8 14.2-7.2 15-15Z"/>
+                  </svg>
+                  <span class="mega-feature__title">Not sure which fits?</span>
+                  <span class="mega-feature__desc">Compare licence, launch time, data ownership and pricing side by side. Or answer 3 questions and get a recommendation.</span>
+                  <span class="mega-feature__cta">Compare models <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Platform mega menu -->
+        <li class="nav-item" data-mega>
+          <button class="nav-link nav-trigger" type="button" aria-expanded="false" aria-controls="mega-platform" data-section="platform" data-current>
+            Platform
+            <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg>
+          </button>
+          <div class="mega" id="mega-platform">
+            <div class="container mega__inner">
+              <div class="mega__main">
+                <p class="mega__label">Five layers, one in-house stack</p>
+                <ul class="mega-rows" role="list">
+                  <li>
+                    <a class="mega-row" href="../platform/frontend.html">
+                      <span class="code">01</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Front-End &amp; Apps</span><span class="mega-row__desc">Branded web, PWA and Android apps with your own skin.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/back-office.html" aria-current="page">
+                      <span class="code">02</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Back Office &amp; Agents</span><span class="mega-row__desc">Players, risk, reports and multi-level agent trees.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/payments.html">
+                      <span class="code">03</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Payments</span><span class="mega-row__desc">Local e-wallets, instant bank rails and crypto in one cashier.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/growth.html">
+                      <span class="code">04</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Operations &amp; Growth</span><span class="mega-row__desc">CRM, bonuses, segments and BI on live data.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="mega-row" href="../platform/infrastructure.html">
+                      <span class="code">05</span>
+                      <span class="mega-row__text"><span class="mega-row__title">Infrastructure &amp; Security</span><span class="mega-row__desc">DDoS scrubbing, edge CDN and multi-region failover.</span></span>
+                      <svg class="icon reveal-arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mega__aside">
+                <a class="mega-feature" href="../platform/index.html">
+                  <svg class="mega-feature__art" viewBox="0 0 240 110" aria-hidden="true">
+                    <path class="art-plate" style="--i:0" d="M120 70l70 16-70 16-70-16Z"/>
+                    <path class="art-plate" style="--i:1" d="M120 56l70 16-70 16-70-16Z"/>
+                    <path class="art-plate" style="--i:2" d="M120 42l70 16-70 16-70-16Z"/>
+                    <path class="art-plate" style="--i:3" d="M120 28l70 16-70 16-70-16Z"/>
+                    <path class="art-plate art-plate--top" style="--i:4" d="M120 14l70 16-70 16-70-16Z"/>
+                  </svg>
+                  <span class="mega-feature__title">Built in-house, end to end</span>
+                  <span class="mega-feature__desc">See how the five layers fit together, from player apps down to the servers.</span>
+                  <span class="mega-feature__cta">Platform overview <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="../games.html">Games</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn--telegram" href="https://t.me/[[TELEGRAM_HANDLE]]" aria-label="Chat on Telegram">
+        <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg>
+        <span class="btn__label">Telegram</span>
+      </a>
+      <a class="btn btn--primary" href="../contact.html">Book a demo</a>
+    </div>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu" data-drawer-toggle>
+      <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-menu"/></svg>
+    </button>
+    <a class="btn btn--secondary nav-fallback" href="#site-footer">Menu</a>
+  </div>
+</header>
+
+<!-- Mobile drawer (< 900px). Kept outside <header> so its fixed position isn't trapped by the header's backdrop-filter. -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+  <div class="drawer__head">
+    <a class="logo" href="../index.html" aria-label="Star Gaming Tech home">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <ellipse cx="16" cy="16" rx="14" ry="6.5" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"/>
+        <path fill="currentColor" d="M16 5.5c.7 5.2 5.3 9.8 10.5 10.5-5.2.7-9.8 5.3-10.5 10.5-.7-5.2-5.3-9.8-10.5-10.5 5.2-.7 9.8-5.3 10.5-10.5Z"/>
+        <circle fill="currentColor" cx="23.5" cy="7.3" r="1.6"/>
+      </svg>
+      <span class="logo__word">Star Gaming <span>Tech</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Close menu" data-drawer-close>
+      <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-close"/></svg>
+    </button>
+  </div>
+
+  <nav class="drawer__body" aria-label="Main">
+    <details class="drawer__group" name="drawer-menu">
+      <summary>Solutions <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg></summary>
+      <ul class="drawer__sub" role="list">
+        <li><a class="drawer__sublink" href="../solutions/white-label.html"><span class="code">01</span><span class="drawer__subtext"><span class="drawer__subtitle">White Label</span><span class="drawer__subdesc">Our licence, fastest launch</span></span></a></li>
+        <li><a class="drawer__sublink" href="../solutions/turnkey.html"><span class="code">02</span><span class="drawer__subtext"><span class="drawer__subtitle">Turnkey</span><span class="drawer__subdesc">Your licence, our full platform</span></span></a></li>
+        <li><a class="drawer__sublink" href="../solutions/game-api.html"><span class="code">03</span><span class="drawer__subtext"><span class="drawer__subtitle">Game API</span><span class="drawer__subdesc">Add games to your existing site</span></span></a></li>
+        <li><a class="drawer__sublink" href="../solutions/compare.html"><span class="code">04</span><span class="drawer__subtext"><span class="drawer__subtitle">Compare models</span><span class="drawer__subdesc">Side by side, plus a 3-question picker</span></span></a></li>
+      </ul>
+    </details>
+
+    <details class="drawer__group" name="drawer-menu">
+      <summary>Platform <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-chevron-down"/></svg></summary>
+      <ul class="drawer__sub" role="list">
+        <li><a class="drawer__sublink" href="../platform/index.html"><span class="code">00</span><span class="drawer__subtext"><span class="drawer__subtitle">Platform overview</span><span class="drawer__subdesc">How the five layers fit together</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/frontend.html"><span class="code">01</span><span class="drawer__subtext"><span class="drawer__subtitle">Front-End &amp; Apps</span><span class="drawer__subdesc">Branded web and mobile sites</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/back-office.html" aria-current="page"><span class="code">02</span><span class="drawer__subtext"><span class="drawer__subtitle">Back Office &amp; Agents</span><span class="drawer__subdesc">Players, risk, reports, agents</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/payments.html"><span class="code">03</span><span class="drawer__subtext"><span class="drawer__subtitle">Payments</span><span class="drawer__subdesc">Local methods and crypto</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/growth.html"><span class="code">04</span><span class="drawer__subtext"><span class="drawer__subtitle">Operations &amp; Growth</span><span class="drawer__subdesc">CRM, bonuses and BI</span></span></a></li>
+        <li><a class="drawer__sublink" href="../platform/infrastructure.html"><span class="code">05</span><span class="drawer__subtext"><span class="drawer__subtitle">Infrastructure &amp; Security</span><span class="drawer__subdesc">DDoS protection, CDN, failover</span></span></a></li>
+      </ul>
+    </details>
+
+    <a class="drawer__link" href="../games.html">Games</a>
+    <a class="drawer__link" href="../about.html">About</a>
+    <a class="drawer__link" href="../contact.html">Contact</a>
+  </nav>
+
+  <div class="drawer__cta">
+    <a class="btn btn--telegram btn--lg" href="https://t.me/[[TELEGRAM_HANDLE]]">
+      <svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg>
+      Telegram
+    </a>
+    <a class="btn btn--primary btn--lg" href="../contact.html">Book a demo</a>
+  </div>
+</div>
+<!-- /partial:header -->
+
+<main id="main" class="site-main">
+  <div class="guides" aria-hidden="true"></div>
+
+  <!-- ==================================================================
+       HERO — layer index, pitch, facts; layer-specific console mock
+       ================================================================== -->
+  <section class="sol-hero" aria-labelledby="page-title">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="index.html">Platform</a></li>
+          <li><span aria-current="page">Back Office &amp; Agents</span></li>
+        </ol>
+      </nav>
+      <div class="grid sol-hero__grid">
+        <div class="col-6 sol-hero__copy">
+          <p class="section-index">Layer <b>02</b> / 05 · Operator console</p>
+          <h1 class="sol-hero__title" id="page-title">Run players, agents and risk from one console.</h1>
+          <p class="lead sol-hero__lead">The console behind every brand: real-time player management, a multi-level agent network with live commission, and risk flags that surface before money moves.</p>
+          <dl class="facts"><div><dt>Agent levels</dt><dd>Unlimited<small>tiered commission</small></dd></div><div><dt>Data</dt><dd>Real-time<small>no overnight batches</small></dd></div><div><dt>Access</dt><dd>Role-based<small>every action logged</small></dd></div></dl>
+          <div class="sol-hero__ctas">
+            <a class="btn btn--primary btn--lg" href="../contact.html">Book a demo <svg class="icon icon--arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></a>
+            <a class="btn btn--secondary btn--lg" href="index.html#back-office">All five layers</a>
+          </div>
+        </div>
+        <figure class="col-6 lm">
+          <div class="dash-mock" role="img" aria-label="Back-office preview with demo data: agent tree with downline counts, GGR and commission per level, and a risk queue with three open flags.">
+            <div class="dm-bar" aria-hidden="true"><span class="dm-path">bo/agents <span>· brand: demo-01</span></span><span class="dm-live dm-caps">Live</span></div>
+            <div class="dm-row dm-kpis" aria-hidden="true"><div class="dm-kpi"><span class="dm-kpi__label dm-caps">Agents</span><span class="dm-kpi__value">312</span><span class="dm-kpi__delta ">4 levels</span></div><div class="dm-kpi"><span class="dm-kpi__label dm-caps">Online</span><span class="dm-kpi__value">12,480</span><span class="dm-kpi__delta ">players</span></div><div class="dm-kpi"><span class="dm-kpi__label dm-caps">GGR today</span><span class="dm-kpi__value">$184.2k</span><span class="dm-kpi__delta dm-up">+3.2%</span></div><div class="dm-kpi"><span class="dm-kpi__label dm-caps">Flags open</span><span class="dm-kpi__value">3</span><span class="dm-kpi__delta ">SLA 15 min</span></div></div>
+            <div class="lm__section" aria-hidden="true">
+              <p class="lm__head"><span><b>Agent tree</b> · today</span><span>Commission live</span></p>
+              <ul class="tree">
+                <li class="is-head"><span>Agent</span><span>Down</span><span>GGR</span><span>Comm</span></li>
+                <li style="--lvl:0"><span class="tree__id">MA-001<small>master</small></span><span>1,240</span><span>$62.4k</span><span>35%</span></li>
+                <li style="--lvl:1"><span class="tree__id">SA-014<small>super</small></span><span>412</span><span>$21.8k</span><span>25%</span></li>
+                <li style="--lvl:2"><span class="tree__id">AG-310</span><span>88</span><span>$4.9k</span><span>15%</span></li>
+                <li style="--lvl:2"><span class="tree__id">AG-311</span><span>61</span><span>$3.2k</span><span>15%</span></li>
+                <li style="--lvl:1"><span class="tree__id">SA-022<small>super</small></span><span>377</span><span>$18.1k</span><span>25%</span></li>
+                <li style="--lvl:2"><span class="tree__id">AG-402</span><span>104</span><span>$6.7k</span><span>15%</span></li>
+              </ul>
+            </div>
+            <div class="lm__section" aria-hidden="true">
+              <p class="lm__head"><span><b>Risk queue</b></span><span>3 open</span></p>
+              <ul class="flags">
+                <li><span>05:58</span><span class="dm-s--err">FLAG</span><span>Velocity: 6 deposits in 10 min · P-48213</span><span>review</span></li>
+                <li><span>05:41</span><span class="dm-s--warn">KYC</span><span>Document name mismatch · P-30777</span><span>hold</span></li>
+                <li><span>05:12</span><span class="dm-s--warn">BONUS</span><span>Same device on 3 accounts</span><span>review</span></li>
+              </ul>
+            </div>
+            <div class="dm-row dm-foot dm-caps" aria-hidden="true"><span>Demo data · illustrative</span><span>tick 1.0s</span></div>
+          </div>
+          <figcaption class="lm__caption">Agent tree and risk queue. Figures are demo data.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       01 · FEATURES — ASYMMETRIC EDITORIAL, alternating sides
+       ================================================================== -->
+  <section class="lf" aria-labelledby="f-title">
+    <div class="container">
+      <header class="grid section-head">
+        <p class="section-index">Capabilities</p>
+        <h2 class="section-head__title" id="f-title">Everything your ops team touches, in one place.</h2>
+        <p class="section-head__aside">Finance, risk, support and your agent network work from the same live data, with permissions that match their jobs.</p>
+      </header>
+      <ol class="lf__list" role="list">
+        <li class="grid lf__block">
+          <div class="lf__copy">
+            <p class="code">F1 / 04 · Multi-tier agents</p>
+            <h3 class="lf__title">An agent network that pays itself correctly.</h3>
+            <p class="lf__text">Build as many levels as your network needs. Each level gets its own commission model, and statements update with every settled round, not at month end.</p>
+            <ul class="lf__points" role="list"><li>Unlimited levels</li><li>Revenue share, turnover, CPA or hybrid</li><li>Agent portal with live statements</li></ul>
+          </div>
+          <div class="lf__visual"><div class="fx"><p class="fx__head"><span><b>Commission split</b></span><span>on 10,000.00 GGR</span></p><ul class="fx-meter" role="list"><li><span>Master · 35%</span><i style="--v:100%"></i><b>3,500.00</b></li><li><span>Super · 25%</span><i style="--v:71%"></i><b>2,500.00</b></li><li><span>Agent · 15%</span><i style="--v:43%"></i><b>1,500.00</b></li><li><span>Operator net</span><i style="--v:71%"></i><b>2,500.00</b></li></ul></div></div>
+        </li>
+        <li class="grid lf__block">
+          <div class="lf__copy">
+            <p class="code">F2 / 04 · Real-time player view</p>
+            <h3 class="lf__title">One screen per player, always current.</h3>
+            <p class="lf__text">Profile, wallet, bets, bonuses, limits and notes on one page. Changes take effect immediately, and every manual adjustment goes through an approval step.</p>
+            <ul class="lf__points" role="list"><li>360° player profile</li><li>Adjustments with approval</li><li>Notes and contact history</li></ul>
+          </div>
+          <div class="lf__visual"><div class="fx"><p class="fx__head"><span><b>Player P-30441</b></span><span>today</span></p><ol class="fx-log" role="list"><li><span>09:12</span><span class="dm-s--ok">DEP</span><span>DuitNow · approved</span><span>+500.00</span></li><li><span>09:14</span><span class="dm-s--ok">BONUS</span><span>Reload 25% credited</span><span>+125.00</span></li><li><span>09:31</span><span class="dm-s--ok">BET</span><span>Live baccarat · round 88213</span><span>-40.00</span></li><li><span>10:02</span><span class="dm-s--warn">LIMIT</span><span>Daily deposit limit set by player</span><span>2,000.00</span></li><li><span>10:05</span><span class="">NOTE</span><span>Support: prefers Telegram</span><span>—</span></li></ol></div></div>
+        </li>
+        <li class="grid lf__block">
+          <div class="lf__copy">
+            <p class="code">F3 / 04 · Risk and fraud flags</p>
+            <h3 class="lf__title">Catch it before the money moves.</h3>
+            <p class="lf__text">A rules engine scores deposits, bets and withdrawals as they happen. Anything over the line lands in a review queue with an SLA, not in next week's report.</p>
+            <ul class="lf__points" role="list"><li>Velocity and amount rules</li><li>Multi-account by device and IP</li><li>Bonus-abuse detection</li></ul>
+          </div>
+          <div class="lf__visual"><div class="fx"><p class="fx__head"><span><b>Risk rules</b></span><span>active</span></p><ul class="fx-rules" role="list"><li><span>Deposits in 10 min</span><code>&gt; 5</code><em class="">ON</em></li><li><span>Accounts per device</span><code>&gt; 2</code><em class="">ON</em></li><li><span>Withdrawal after bonus</span><code>&lt; 24 h</code><em class="">ON</em></li><li><span>Bet size vs. average</span><code>&gt; 20×</code><em class="">ON</em></li><li><span>Country mismatch (IP vs. KYC)</span><code>any</code><em class="off">OFF</em></li></ul></div></div>
+        </li>
+        <li class="grid lf__block">
+          <div class="lf__copy">
+            <p class="code">F4 / 04 · Roles and audit</p>
+            <h3 class="lf__title">Everyone sees what their job needs. Nothing more.</h3>
+            <p class="lf__text">Granular permissions per role and per brand, with two-factor sign-in and IP allow-lists. Every action is written to an audit log you can export.</p>
+            <ul class="lf__points" role="list"><li>Per-role, per-brand permissions</li><li>2FA and IP allow-lists</li><li>Immutable audit log</li></ul>
+          </div>
+          <div class="lf__visual"><div class="fx"><p class="fx__head"><span><b>Permissions</b></span><span>by role</span></p><table class="fx-grid"><thead><tr><th scope="col">Action</th><th scope="col">Admin</th><th scope="col">Finance</th><th scope="col">Risk</th><th scope="col">Support</th></tr></thead><tbody><tr><th scope="row">Approve payouts</th><td>✓</td><td>✓</td><td class="no">—</td><td class="no">—</td></tr><tr><th scope="row">Adjust balance</th><td>✓</td><td>✓</td><td class="no">—</td><td class="no">—</td></tr><tr><th scope="row">Freeze account</th><td>✓</td><td class="no">—</td><td>✓</td><td class="no">—</td></tr><tr><th scope="row">Edit player notes</th><td>✓</td><td class="no">—</td><td>✓</td><td>✓</td></tr><tr><th scope="row">Export reports</th><td>✓</td><td>✓</td><td>✓</td><td class="no">—</td></tr></tbody></table></div></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       02 · CHECKLIST — HAIRLINE DATA MATRIX
+       ================================================================== -->
+  <section class="section" aria-labelledby="cap-title">
+    <div class="container">
+      <header class="grid section-head">
+        <p class="section-index">Checklist</p>
+        <h2 class="section-head__title" id="cap-title">What's in the Back Office layer.</h2>
+        <p class="section-head__aside">Included means it ships with every model. Add-on means we scope and quote it in your proposal.</p>
+      </header>
+      <table class="cap">
+        <caption class="visually-hidden">Back Office &amp; Agents capabilities and availability</caption>
+        <thead><tr><th scope="col">Capability</th><th scope="col">What it does</th><th scope="col">Availability</th></tr></thead>
+        <tbody><tr><th scope="row"><span class="code">01</span>Player search and profile</th><td>Find any player in under a second; full 360° view.</td><td><span class="tag">Included</span></td></tr><tr><th scope="row"><span class="code">02</span>Manual adjustments</th><td>Balance and bonus changes with maker-checker approval.</td><td><span class="tag">Included</span></td></tr><tr><th scope="row"><span class="code">03</span>Agent hierarchy</th><td>Unlimited levels with sub-agent creation limits.</td><td><span class="tag">Included</span></td></tr><tr><th scope="row"><span class="code">04</span>Commission models</th><td>Revenue share, turnover, CPA or hybrid per level.</td><td><span class="tag">Included</span></td></tr><tr><th scope="row"><span class="code">05</span>Agent portal</th><td>Agents see their downline, statements and links.</td><td><span class="tag">Included</span></td></tr><tr><th scope="row"><span class="code">06</span>Risk rules engine</th><td>Configurable rules with scored review queues.</td><td><span class="tag">Included</span></td></tr><tr><th scope="row"><span class="code">07</span>KYC review</th><td>Document upload, review and expiry tracking.</td><td><span class="tag">Included</span></td></tr><tr><th scope="row"><span class="code">08</span>Third-party KYC provider</th><td>Automated ID and liveness checks via a connected vendor.</td><td><span class="tag tag--addon">Add-on</span></td></tr><tr><th scope="row"><span class="code">09</span>Roles and 2FA</th><td>Granular permissions, two-factor sign-in, IP allow-lists.</td><td><span class="tag">Included</span></td></tr><tr><th scope="row"><span class="code">10</span>Reports and export</th><td>Real-time reports with CSV export and a reporting API.</td><td><span class="tag">Included</span></td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       03 · WORKS WITH — HOVER-LINKED INDEX to the other four layers
+       ================================================================== -->
+  <section class="section" aria-labelledby="works-title" style="padding-top: 0;">
+    <div class="container">
+      <header class="grid section-head">
+        <p class="section-index">Works with</p>
+        <h2 class="section-head__title" id="works-title">Four layers, one data model.</h2>
+        <p class="section-head__aside">Back Office shares players, money and events with the rest of the stack. No connectors, no nightly syncs.</p>
+      </header>
+      <ol class="wl-index" role="list">
+        <li class="wl-index__row">
+          <span class="code wl-index__code">01 · FE</span>
+          <h3 class="wl-index__title"><a href="frontend.html">Front-End &amp; Apps</a></h3>
+          <p class="wl-index__desc">Lobby layout, banners and player limits are set here and shown there.</p>
+          <ul class="wl-index__specs" role="list"><li>Lobby config</li><li>Player limits</li></ul>
+          <svg class="icon wl-index__arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+        </li>
+        <li class="wl-index__row">
+          <span class="code wl-index__code">03 · PAY</span>
+          <h3 class="wl-index__title"><a href="payments.html">Payments</a></h3>
+          <p class="wl-index__desc">Payout approvals and payment history live in the player view.</p>
+          <ul class="wl-index__specs" role="list"><li>Payout queues</li><li>Reconciliation</li></ul>
+          <svg class="icon wl-index__arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+        </li>
+        <li class="wl-index__row">
+          <span class="code wl-index__code">04 · GRW</span>
+          <h3 class="wl-index__title"><a href="growth.html">Operations &amp; Growth</a></h3>
+          <p class="wl-index__desc">Segments and bonuses are built on the same player data.</p>
+          <ul class="wl-index__specs" role="list"><li>Shared player data</li><li>Bonus audit</li></ul>
+          <svg class="icon wl-index__arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+        </li>
+        <li class="wl-index__row">
+          <span class="code wl-index__code">05 · INF</span>
+          <h3 class="wl-index__title"><a href="infrastructure.html">Infrastructure &amp; Security</a></h3>
+          <p class="wl-index__desc">Console access runs behind SSO, IP allow-lists and the same edge.</p>
+          <ul class="wl-index__specs" role="list"><li>SSO + 2FA</li><li>Encrypted at rest</li></ul>
+          <svg class="icon wl-index__arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       04 · CTA BAND
+       ================================================================== -->
+  <section class="cta-band" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="grid cta-band__grid">
+        <p class="section-index">Next step</p>
+        <div class="cta-band__copy">
+          <h2 class="cta-band__title" id="cta-title">See your agent network on it.</h2>
+          <p class="cta-band__text">A 30-minute walkthrough of the console with your agent structure and commission plan loaded in.</p>
+          <div class="cta-band__ctas">
+            <a class="btn btn--primary btn--lg" href="../contact.html">Book a demo <svg class="icon icon--arrow" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-arrow-right"/></svg></a>
+            <a class="btn btn--telegram btn--lg" href="https://t.me/[[TELEGRAM_HANDLE]]"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg>Chat on Telegram</a>
+          </div>
+        </div>
+        <div class="cta-band__aside">
+          <p class="cta-band__agenda-label">On the call</p>
+          <ol class="cta-band__agenda"><li>Map your agent levels and commission</li><li>Walk through a player profile, live</li><li>Set up roles for your team</li><li>Review risk rules for your markets</li></ol>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- partial:footer -->
+<footer class="site-footer" id="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="Footer">
+      <div>
+        <h2 class="footer-nav__title">Solutions</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../solutions/white-label.html">White Label</a></li>
+          <li><a href="../solutions/turnkey.html">Turnkey</a></li>
+          <li><a href="../solutions/game-api.html">Game API &amp; Aggregation</a></li>
+          <li><a href="../solutions/compare.html">Compare models</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-nav__title">Platform</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../platform/index.html">Overview</a></li>
+          <li><a href="../platform/frontend.html">Front-End &amp; Apps</a></li>
+          <li><a href="../platform/back-office.html" aria-current="page">Back Office &amp; Agents</a></li>
+          <li><a href="../platform/payments.html">Payments</a></li>
+          <li><a href="../platform/growth.html">Operations &amp; Growth</a></li>
+          <li><a href="../platform/infrastructure.html">Infrastructure &amp; Security</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-nav__title">Company</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-nav__title">Legal</h2>
+        <ul class="footer-nav__list" role="list">
+          <li><a href="../legal/privacy.html">Privacy policy</a></li>
+          <li><a href="../legal/terms.html">Terms of use</a></li>
+          <li><a href="../legal/cookies.html">Cookie policy</a></li>
+          <li><a href="../legal/responsible-gaming.html">Responsible gaming</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="footer-brand">
+      <div class="footer-brand__lockup">
+        <a class="logo" href="../index.html" aria-label="Star Gaming Tech home">
+          <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <ellipse cx="16" cy="16" rx="14" ry="6.5" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.5"/>
+            <path fill="currentColor" d="M16 5.5c.7 5.2 5.3 9.8 10.5 10.5-5.2.7-9.8 5.3-10.5 10.5-.7-5.2-5.3-9.8-10.5-10.5 5.2-.7 9.8-5.3 10.5-10.5Z"/>
+            <circle fill="currentColor" cx="23.5" cy="7.3" r="1.6"/>
+          </svg>
+          <span class="logo__word">Star Gaming <span>Tech</span></span>
+        </a>
+        <p class="footer-brand__tagline">One in-house platform. Three ways to launch. Live fast, stay online.</p>
+      </div>
+      <ul class="social" role="list">
+        <li><a href="https://t.me/[[TELEGRAM_HANDLE]]" aria-label="Telegram"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-telegram"/></svg></a></li>
+        <li><a href="https://wa.me/[[WHATSAPP_NUMBER]]" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-whatsapp"/></svg></a></li>
+        <li><a href="mailto:[[EMAIL]]" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-mail"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/[[LINKEDIN_SLUG]]" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="../assets/img/icons/sprite.svg#i-linkedin"/></svg></a></li>
+      </ul>
+    </div>
+
+    <div class="footer-legal">
+      <p>&copy; 2026 Star Gaming Tech. All rights reserved.</p>
+      <p class="footer-rg">
+        <span class="age-badge" aria-hidden="true">18+</span>
+        <span>Star Gaming Tech supplies software to licensed operators and does not offer gambling to the public. Gambling is for adults 18+ (or the legal age where you live) only. Play responsibly. Read our <a href="../legal/responsible-gaming.html">responsible gaming statement</a>.</span>
+      </p>
+    </div>
+  </div>
+</footer>
+<!-- /partial:footer -->
+</body>
+</html>
