@@ -51,5 +51,5 @@ between markers in a page; it is overwritten on the next sync.
 
 ## Placeholders
 
-`[[TELEGRAM_HANDLE]]`, `[[WHATSAPP_NUMBER]]`, `[[LINKEDIN_SLUG]]` are
-client content slots (PLAN.md §7). Replace them here, then sync.
+The only contact channel is email (`info@stargamingtech.com`). To change it,
+edit it here, then sync, and update the in-page CTAs and `contact.html`.

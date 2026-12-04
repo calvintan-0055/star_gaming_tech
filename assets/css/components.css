@@ -24,7 +24,7 @@
   }
 
   /* ======================================================================
-     Button: primary · secondary · ghost · telegram
+     Button: primary · secondary · ghost · email
      ====================================================================== */
   .btn {
     --btn-h: 44px;
@@ -58,19 +58,18 @@
   .btn--primary:focus-visible { outline-color: var(--text); }
 
   .btn--secondary,
-  .btn--telegram {
+  .btn--email {
     background: transparent;
     border-color: var(--line-strong);
     color: var(--text);
   }
   .btn--secondary:hover,
-  .btn--telegram:hover {
+  .btn--email:hover {
     background: var(--line-faint);
     border-color: var(--accent-2-line);
     box-shadow: var(--glow-accent-2);
     color: var(--text-strong);
   }
-  .btn--telegram .icon { color: var(--telegram); }
 
   .btn--ghost { color: var(--text-2); }
   .btn--ghost:hover { color: var(--text); }
@@ -505,8 +504,8 @@
   .drawer__cta .btn { width: 100%; }
 
   @media (max-width: 1099px) {
-    .header-actions .btn--telegram { width: var(--btn-h); padding: 0; }
-    .header-actions .btn--telegram .btn__label {
+    .header-actions .btn--email { width: var(--btn-h); padding: 0; }
+    .header-actions .btn--email .btn__label {
       position: absolute; width: 1px; height: 1px; overflow: hidden;
       clip: rect(0 0 0 0); white-space: nowrap;
     }

@@ -31,7 +31,6 @@
     name: { valueMissing: 'Enter your name.' },
     company: { valueMissing: 'Enter your company or brand name.' },
     email: { valueMissing: 'Enter your work email.', typeMismatch: 'Enter an email like name@company.com.' },
-    handle: { patternMismatch: 'Use @username for Telegram or a number with country code for WhatsApp.' },
     country: { valueMissing: 'Choose your main target market.' },
     model: { valueMissing: 'Choose a model, or "Not sure yet".' },
     consent: { valueMissing: 'Tick the box so we can reply to you.' },
@@ -135,7 +134,7 @@
     } catch {
       showAlert(
         'Your request didn\'t go through',
-        'Nothing you typed is lost. Try again, or reach us directly on <a href="https://t.me/[[TELEGRAM_HANDLE]]">Telegram</a> or <a href="mailto:info@stargamingtech.com">email</a>.',
+        'Nothing you typed is lost. Try again, or reach us directly by <a href="mailto:info@stargamingtech.com">email</a>.',
       );
     } finally {
       setLoading(false);

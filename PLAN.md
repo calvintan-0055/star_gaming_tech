@@ -31,7 +31,7 @@ Updated: 2026-12-02
 | Promise | One in-house platform. Three ways to launch. Live fast, stay online. |
 | Tone | Plain, confident, technical. No casino hype, no "jackpot" imagery. |
 | Main CTA | **Book a demo** |
-| Fast CTA | **Chat on Telegram** (B2B iGaming buyers expect it) |
+| Fast CTA | **Email us** (`info@stargamingtech.com`) |
 
 How we differ from the reference (so it is not a copy):
 
@@ -73,7 +73,7 @@ Other pages reuse those templates.
 ### Main navigation
 
 ```
-[Logo]  Solutions ▾   Platform ▾   Games   About        [Telegram] [Book a demo]
+[Logo]  Solutions ▾   Platform ▾   Games   About        [Email] [Book a demo]
 ```
 
 - **Solutions ▾** mega menu: White Label · Turnkey · Game API · Compare models
@@ -84,7 +84,7 @@ Other pages reuse those templates.
 ### Footer
 
 4 columns: Solutions · Platform · Company (About, Contact) · Legal.
-Bottom row: logo, short tagline, Telegram / WhatsApp / email / LinkedIn, `© 2026 Star Gaming Tech`,
+Bottom row: logo, short tagline, email, `© 2026 Star Gaming Tech`,
 **18+ and responsible gaming note**.
 
 ---
@@ -103,7 +103,7 @@ Bottom row: logo, short tagline, Telegram / WhatsApp / email / LinkedIn, `© 202
 | 8 | **Why us** | 4 reasons, short title + one line each. Our wording. | `reason-grid` |
 | 9 | **Launch process** | 4 steps on a timeline: Discover → Configure → Test → Go live. | `step-timeline` |
 | 10 | **FAQ** | 6–8 questions, accordion. | `faq` |
-| 11 | **Final CTA band** | "Ready to launch?" + Book a demo + Telegram. | `cta-band` |
+| 11 | **Final CTA band** | "Ready to launch?" + Book a demo + Email us. | `cta-band` |
 
 ---
 
@@ -150,8 +150,8 @@ Platform overview page (`/platform/index.html`) = big layer diagram + 5 summary 
 
 ### 4.6 Contact / Book a demo
 
-- Left: form — name, company, email, Telegram/WhatsApp handle, country, model of interest (select), monthly budget band (select), message, consent checkbox
-- Right: Telegram, WhatsApp, email, response time promise, office address
+- Left: form — name, company, email, country, model of interest (select), monthly budget band (select), message, consent checkbox
+- Right: email, response time promise, office address
 - Success and error states designed
 - Form backend: `[[FORM_ENDPOINT]]` (Formspree / Web3Forms / Cloudflare Worker — to decide)
 
@@ -218,7 +218,7 @@ alternating sections separate, emerald status colour, and controlled lighting pe
 
 ### Components to design in Figma
 
-`header` (default + scrolled + mobile drawer) · `mega-menu` · `button` (primary, secondary, ghost, Telegram) ·
+`header` (default + scrolled + mobile drawer) · `mega-menu` · `button` (primary, secondary, ghost, email) ·
 `hero` · `dash-mock` · `stat-strip` · `model-card` · `model-quiz` (3 states) · `layer-stack` ·
 `chip` (default/active) · `logo-marquee` · `feature-tile` · `reason-card` · `step-timeline` ·
 `faq` (closed/open) · `cta-band` · `compare-table` · `provider-card` · `form-field` (default/focus/error) ·
@@ -268,7 +268,7 @@ Rules:
 | Licence held (jurisdiction, number) | White Label, About, footer | Yes, before launch |
 | Real provider list (+ logo permission) | Games | No |
 | Back-office screenshots | Hero, Platform | No (we mock) |
-| Contact: Telegram, WhatsApp, address | Contact, footer | Yes, before launch |
+| Contact: address | Contact, footer | Yes, before launch |
 | Legal entity, registration no., email | Legal pages, About, footer | Done 2026-12-03: STAR GAMING TECHNOLOGY SDN. BHD., 201401012248 (1088328-A), info@stargamingtech.com (also used for privacy, security and compliance contacts until role addresses are given) |
 | Form destination | Contact | Yes, before launch |
 | Domain | Deploy | Before launch |

@@ -77,7 +77,6 @@
     --accent-ink: #070B1A;         /* text on gold (= --bg) */
     --accent-hover: #FFD466;
     --accent-2-hover: #82A8FF;
-    --telegram: #2AABEE;           /* icon tint only, never a text colour */
     --ok-line: rgba(52, 211, 153, .38);         /* emerald hairline (badges) */
     --accent-line: rgba(255, 200, 61, .55);     /* gold hover hairline */
     --accent-2-line: rgba(91, 140, 255, .60);   /* blue hover hairline, connectors */

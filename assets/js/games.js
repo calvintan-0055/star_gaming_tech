@@ -150,6 +150,6 @@
       countEl.textContent = 'The provider list could not be loaded.';
       empty.hidden = false;
       empty.querySelector('h3').textContent = 'Provider list unavailable';
-      empty.querySelector('p').textContent = 'Refresh the page, or ask us on Telegram for the full provider list and game counts.';
+      empty.querySelector('p').textContent = 'Refresh the page, or email us for the full provider list and game counts.';
     });
 })();
