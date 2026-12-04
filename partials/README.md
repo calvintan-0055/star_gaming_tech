@@ -19,7 +19,7 @@ The single source for markup shared by every page. Not deployed.
 <!-- /partial:head -->
 <title>White Label iGaming Platform · Star Gaming Tech</title>
 <meta name="description" content="…">
-<link rel="canonical" href="https://[[DOMAIN]]/solutions/white-label.html">
+<link rel="canonical" href="https://stargamingtech.com/solutions/white-label.html">
 <!-- Open Graph tags … -->
 </head>
 <body class="page-white-label">
@@ -52,4 +52,4 @@ between markers in a page; it is overwritten on the next sync.
 ## Placeholders
 
 The only contact channel is email (`info@stargamingtech.com`). To change it,
-edit it here, then sync, and update the in-page CTAs and `contact.html`.
+edit it here, then sync, and update the in-page CTAs, `contact.html` and `demo.html`.

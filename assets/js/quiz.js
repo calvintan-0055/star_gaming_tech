@@ -92,7 +92,7 @@
         <ul class="quiz__why">${why.map((w) => `<li>${icon(root, 'i-check')}<span>${w}</span></li>`).join('')}</ul>
         ${alt ? `<p class="quiz__alt">Also consider <b>${MODELS[alt.id].name}</b> ${alt.note}.</p>` : ''}
         <div class="quiz__actions">
-          <a class="btn btn--primary" href="${root}contact.html?model=${pick}">Book a ${m.name} demo ${icon(root, 'i-arrow-right')}</a>
+          <a class="btn btn--primary" href="${root}demo.html?model=${pick}">Book a ${m.name} demo ${icon(root, 'i-arrow-right')}</a>
           <a class="btn btn--secondary" href="${root}${m.page}">Explore ${m.name}</a>
         </div>`;
     };

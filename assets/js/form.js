@@ -1,5 +1,6 @@
 /* ==========================================================================
-   Star Gaming Tech — Book a demo form
+   Star Gaming Tech — lead forms (Book a demo on demo.html,
+   Send a message on contact.html)
    - Validation on blur and submit: inline messages (aria-invalid +
      aria-describedby), an error summary, focus moves to the first problem.
    - States: idle → loading (button spinner, fields locked) → success panel
@@ -7,7 +8,8 @@
    - Endpoint comes from data-endpoint. While it is still the [[FORM_ENDPOINT]]
      placeholder (PLAN.md §7) the form runs in demo mode: it simulates a send.
      Add ?demo=error to the URL to preview the error state.
-   - ?model=wl|tk|api preselects "Model of interest" (links from the picker).
+   - ?model=wl|tk|api preselects "Model of interest" (links from the picker);
+     ?subject=licence|sales|... preselects "Subject" on the message form.
    - A honeypot field drops obvious bots without a CAPTCHA.
    ========================================================================== */
 (() => {
@@ -18,6 +20,7 @@
 
   const btn = form.querySelector('[type="submit"]');
   const btnLabel = btn.querySelector('[data-label]');
+  const idleLabel = btnLabel.textContent;
   const alertBox = document.querySelector('[data-form-alert]');
   const alertList = alertBox.querySelector('ul');
   const alertTitle = alertBox.querySelector('strong');
@@ -30,9 +33,12 @@
   const MESSAGES = {
     name: { valueMissing: 'Enter your name.' },
     company: { valueMissing: 'Enter your company or brand name.' },
-    email: { valueMissing: 'Enter your work email.', typeMismatch: 'Enter an email like name@company.com.' },
+    email: { valueMissing: 'Enter your email address.', typeMismatch: 'Enter an email like name@company.com.' },
+    telegram: { patternMismatch: 'Enter a Telegram username like @yourname: 5–32 letters, numbers or underscores.' },
     country: { valueMissing: 'Choose your main target market.' },
     model: { valueMissing: 'Choose a model, or "Not sure yet".' },
+    subject: { valueMissing: 'Choose a subject.' },
+    message: { valueMissing: 'Write a short message.' },
     consent: { valueMissing: 'Tick the box so we can reply to you.' },
   };
 
@@ -66,15 +72,18 @@
     });
   });
 
-  /* ---- Preselect model from ?model= ------------------------------------ */
-  const model = params.get('model');
-  if (model && $f('model').querySelector(`option[value="${CSS.escape(model)}"]`)) $f('model').value = model;
+  /* ---- Preselect selects from the URL (?model=, ?subject=) ------------- */
+  ['model', 'subject'].forEach((name) => {
+    const v = params.get(name);
+    const el = $f(name);
+    if (v && el instanceof HTMLSelectElement && el.querySelector(`option[value="${CSS.escape(v)}"]`)) el.value = v;
+  });
 
   /* ---- States ----------------------------------------------------------- */
   const setLoading = (on) => {
     btn.classList.toggle('is-loading', on);
     btn.setAttribute('aria-disabled', String(on));
-    btnLabel.textContent = on ? 'Sending…' : 'Request a demo';
+    btnLabel.textContent = on ? 'Sending…' : idleLabel;
     form.querySelectorAll('input, select, textarea').forEach((el) => { el.readOnly = on; });
     form.setAttribute('aria-busy', String(on));
   };
@@ -133,7 +142,7 @@
       showSent();
     } catch {
       showAlert(
-        'Your request didn\'t go through',
+        'That didn\'t go through',
         'Nothing you typed is lost. Try again, or reach us directly by <a href="mailto:info@stargamingtech.com">email</a>.',
       );
     } finally {

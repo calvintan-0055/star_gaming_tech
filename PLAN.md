@@ -59,7 +59,8 @@ How we differ from the reference (so it is not a copy):
 /platform/growth.html           Operations & Growth (CRM, BI)
 /games.html                     Game portfolio (filterable)
 /about.html                     About us
-/contact.html                   Contact + Book a demo form
+/demo.html                      Book a demo form
+/contact.html                   Contact: general message form (?subject=licence etc.)
 /legal/privacy.html             Privacy policy
 /legal/terms.html               Terms of use
 /legal/cookies.html             Cookie policy
@@ -238,7 +239,7 @@ star_gaming_tech/
 ├─ index.html
 ├─ solutions/   white-label.html, turnkey.html, game-api.html, compare.html
 ├─ platform/    index.html, frontend.html, back-office.html, payments.html, infrastructure.html, growth.html
-├─ games.html  about.html  contact.html  404.html
+├─ games.html  about.html  contact.html  demo.html  404.html
 ├─ legal/       privacy.html, terms.html, cookies.html, responsible-gaming.html
 ├─ assets/
 │  ├─ css/      tokens.css, base.css, components.css, pages.css
@@ -265,13 +266,13 @@ Rules:
 |---|---|---|
 | Logo + brand colours | Figma | Done — we design them (navy + gold) |
 | `[[PROVIDER_COUNT]]`, `[[GAME_COUNT]]`, `[[UPTIME]]`, `[[MITIGATION_CAPACITY]]`, `[[RESPONSE_SLA]]` | Home, Platform | No (placeholders) |
-| Licence held (jurisdiction, number) | White Label, About, footer | Yes, before launch |
+| Licence held (jurisdiction, number) | About | Decided 2026-12-04: not published. About links to contact.html?subject=licence ("Request our licence details") |
 | Real provider list (+ logo permission) | Games | No |
 | Back-office screenshots | Hero, Platform | No (we mock) |
-| Contact: address | Contact, footer | Yes, before launch |
+| Contact: address | — | Decided 2026-12-04: no office address on the site |
 | Legal entity, registration no., email | Legal pages, About, footer | Done 2026-12-03: STAR GAMING TECHNOLOGY SDN. BHD., 201401012248 (1088328-A), info@stargamingtech.com (also used for privacy, security and compliance contacts until role addresses are given) |
 | Form destination | Contact | Yes, before launch |
-| Domain | Deploy | Before launch |
+| Domain | Deploy | Done 2026-12-04: stargamingtech.com (DNS pending; served from GitHub Pages default URL until then) |
 
 ---
 

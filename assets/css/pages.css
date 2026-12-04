@@ -433,7 +433,9 @@
      ABOUT — hero tally · 01 editorial · 02 track explorer · 03 matrix ·
      04 values band · 05 sticky split
      ====================================================================== */
-  .ab-tally dd.ph { font-size: var(--fs-20); line-height: 1.4; letter-spacing: .02em; text-underline-offset: 6px; }
+  /* Licence cell: a request link instead of a figure */
+  .ab-tally__req { display: flex; align-items: flex-end; min-height: 1em; }
+  .ab-tally__req .arrow-link { font-size: var(--fs-16); line-height: 1.4; letter-spacing: 0; }
 
   /* ---- 01 · Story: asymmetric editorial 7/5 -------------------------- */
   .ab-story { row-gap: var(--space-7); }
@@ -600,7 +602,6 @@
   .ab-reg dt { display: grid; gap: var(--space-2); font: 600 var(--fs-16) / 1.3 var(--font-display); color: var(--text); }
   .ab-reg dd { display: grid; gap: 4px; margin: 0; }
   .ab-reg__main { font-size: var(--fs-16); color: var(--text); }
-  .ab-reg__main.ph { color: var(--text); }
   .ab-reg__sub { font-size: var(--fs-14); line-height: 1.5; color: var(--text-2); }
   @media (min-width: 900px) {
     .ab-presence__head { grid-column: 1 / span 4; position: sticky; top: calc(var(--header-h) + var(--space-6)); align-self: start; }
@@ -609,8 +610,30 @@
   @media (max-width: 899px) {
     .ab-presence__body { margin-top: var(--space-7); }
   }
+  /* Licence details: on request (replaces the published licence rows) */
+  .ab-req { display: grid; gap: var(--space-5); justify-items: start; padding-block: var(--space-5) var(--space-6); border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line); }
+  .ab-req__text { max-width: 52ch; color: var(--text-2); }
   @media (max-width: 599px) {
     .ab-reg__row { grid-template-columns: 1fr; gap: var(--space-2); }
+  }
+
+  /* ======================================================================
+     CONTACT (contact.html) — sticky split: commitments 4 · form 7
+     ====================================================================== */
+  .req { margin-left: 2px; color: var(--text); }
+  .lead-form__note .req { margin: 0 2px 0 0; }
+  .msg-note { padding-block: var(--space-5) var(--space-6); border-top: 1px solid var(--line-strong); }
+  .msg-note + .msg-note { border-top-color: var(--line); }
+  .msg-note__title { font: 600 var(--fs-20) / 1.25 var(--font-display); letter-spacing: -.01em; color: var(--text); }
+  .msg-note__text { margin-top: var(--space-3); max-width: 44ch; color: var(--text-2); }
+  .msg-note__facts { margin: var(--space-5) 0 calc(-1 * var(--space-6)); }
+  .msg-note__link { margin-top: var(--space-4); }
+  .msg__aside > .section-index { margin-bottom: var(--space-6); }
+  .msg__aside > .section-index + .msg-note { padding-top: 0; border-top: 0; }
+  .msg__main { padding-top: var(--space-5); border-top: 1px solid var(--line-strong); }
+  @media (min-width: 900px) {
+    .msg__aside { grid-column: 1 / span 4; position: sticky; top: calc(var(--header-h) + var(--space-6)); align-self: start; }
+    .msg__main { grid-column: 6 / span 7; grid-row: 1; padding-top: var(--space-8); }
   }
 
   /* ======================================================================

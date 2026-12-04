@@ -11,29 +11,29 @@
 <link rel="preload" href="assets/fonts/ibm-plex-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jetbrains-mono-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="assets/img/brand/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/tokens.css?v=20261203.33">
-<link rel="stylesheet" href="assets/css/base.css?v=20261203.33">
-<link rel="stylesheet" href="assets/css/components.css?v=20261203.33">
-<link rel="stylesheet" href="assets/css/pages.css?v=20261203.33">
-<script src="assets/js/main.js?v=20261203.33" defer></script>
+<link rel="stylesheet" href="assets/css/tokens.css?v=20261204.1">
+<link rel="stylesheet" href="assets/css/base.css?v=20261204.1">
+<link rel="stylesheet" href="assets/css/components.css?v=20261204.1">
+<link rel="stylesheet" href="assets/css/pages.css?v=20261204.1">
+<script src="assets/js/main.js?v=20261204.1" defer></script>
 <script src="assets/js/vendor/lenis.min.js?v=1.3.30" defer></script>
 <script src="assets/js/vendor/gsap.min.js?v=3.15.1" defer></script>
 <script src="assets/js/vendor/ScrollTrigger.min.js?v=3.15.1" defer></script>
 <script src="assets/js/vendor/SplitText.min.js?v=3.15.1" defer></script>
 <script src="assets/js/vendor/DrawSVGPlugin.min.js?v=3.15.1" defer></script>
-<script src="assets/js/motion.js?v=20261203.33" defer></script>
+<script src="assets/js/motion.js?v=20261204.1" defer></script>
 <!-- /partial:head -->
-<title>Book a Demo · Star Gaming Tech</title>
-<meta name="description" content="Book a demo of the Star Gaming Tech platform, or email the team directly. We reply within one business hour.">
-<link rel="canonical" href="https://[[DOMAIN]]/contact.html">
+<title>Contact · Star Gaming Tech</title>
+<meta name="description" content="Send Star Gaming Tech a message: sales questions, partnerships, support, or a request for our licence details. We reply within one business hour.">
+<link rel="canonical" href="https://stargamingtech.com/contact.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Star Gaming Tech">
-<meta property="og:title" content="Book a demo of the Star Gaming Tech platform">
-<meta property="og:description" content="A 30-minute call: your markets, the right model, and the back office live.">
-<meta property="og:url" content="https://[[DOMAIN]]/contact.html">
-<meta property="og:image" content="https://[[DOMAIN]]/assets/img/og/contact.png">
+<meta property="og:title" content="Contact Star Gaming Tech">
+<meta property="og:description" content="Send us a message. Sales, partnerships, support or licence details: we read every one.">
+<meta property="og:url" content="https://stargamingtech.com/contact.html">
+<meta property="og:image" content="https://stargamingtech.com/assets/img/og/contact.png">
 <meta name="twitter:card" content="summary_large_image">
-<script src="assets/js/form.js?v=20261203.33" defer></script>
+<script src="assets/js/form.js?v=20261204.1" defer></script>
 </head>
 <body class="page-contact">
 <!-- partial:header -->
@@ -188,7 +188,7 @@
         <svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-mail"/></svg>
         <span class="btn__label">Email</span>
       </a>
-      <a class="btn btn--primary" href="contact.html" aria-current="page">Book a demo</a>
+      <a class="btn btn--primary" href="demo.html">Book a demo</a>
     </div>
 
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu" data-drawer-toggle>
@@ -247,7 +247,7 @@
       <svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-mail"/></svg>
       Email us
     </a>
-    <a class="btn btn--primary btn--lg" href="contact.html" aria-current="page">Book a demo</a>
+    <a class="btn btn--primary btn--lg" href="demo.html">Book a demo</a>
   </div>
 </div>
 <!-- /partial:header -->
@@ -267,22 +267,50 @@
         </ol>
       </nav>
       <div class="grid page-hero__head">
-        <h1 class="page-hero__title" id="page-title">Book a demo. See your brand on it.</h1>
-        <p class="page-hero__lead">A 30-minute call with our team: we check your markets, recommend a model and walk through the back office live. Prefer to write now? Email the team directly.</p>
+        <h1 class="page-hero__title" id="page-title">Send us a message.</h1>
+        <p class="page-hero__lead">Five fields, one of them optional. Sales questions, partnerships, support or a request for our licence details: a person on our team reads every one.</p>
       </div>
     </div>
   </section>
 
   <!-- ==================================================================
-       02 · FORM (7) + DIRECT CHANNELS (4, sticky)
+       02 · STICKY SPLIT: commitments (4, sticky) + message form (7)
        Endpoint: [[FORM_ENDPOINT]] (PLAN.md §7). Demo mode until it is set.
+       ?subject=licence|sales|partnership|support|media|other preselects Subject.
        ================================================================== -->
-  <section class="contact" aria-label="Contact options">
+  <section class="contact msg" aria-label="Send a message">
     <div class="container grid contact__grid">
 
-      <div class="contact__main">
-        <p class="section-index">Book a demo</p>
+      <aside class="msg__aside" aria-label="How we reply">
+        <p class="section-index">Message us</p>
 
+        <div class="msg-note">
+          <h2 class="msg-note__title">Response commitment</h2>
+          <p class="msg-note__text">We reply by email within <span data-slot="RESPONSE_SLA">one business hour</span> during working hours. Licence and due-diligence requests go straight to our compliance team.</p>
+          <dl class="kv msg-note__facts">
+            <div><dt>Response</dt><dd data-slot="RESPONSE_SLA">Within 1 business hour</dd></div>
+            <div><dt>Hours</dt><dd>Mon–Sat · 09:00–21:00 GMT+8</dd></div>
+            <div><dt>Languages</dt><dd>English, Chinese, Thai, Vietnamese</dd></div>
+          </dl>
+        </div>
+
+        <div class="msg-note">
+          <h2 class="msg-note__title">Looking for a demo instead?</h2>
+          <p class="msg-note__text">The demo form asks a few more questions about your markets and model, so we can tailor the walkthrough to you.</p>
+          <a class="arrow-link msg-note__link" href="demo.html">Book a demo <svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-arrow-right"/></svg></a>
+        </div>
+
+        <div class="channels msg__channels">
+          <p class="channels__label">Prefer email?</p>
+          <a class="channel" href="mailto:info@stargamingtech.com">
+            <svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-mail"/></svg>
+            <span><span class="channel__name">Email</span><span class="channel__meta">info@stargamingtech.com</span></span>
+            <svg class="icon channel__go" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-arrow-right"/></svg>
+          </a>
+        </div>
+      </aside>
+
+      <div class="contact__main msg__main">
         <div class="alert" data-form-alert role="alert" tabindex="-1" hidden>
           <svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg>
           <div>
@@ -293,120 +321,71 @@
         </div>
 
         <form class="lead-form" data-lead-form data-endpoint="[[FORM_ENDPOINT]]" action="[[FORM_ENDPOINT]]" method="post" novalidate>
+          <input type="hidden" name="form" value="message">
           <div class="lead-form__grid">
             <div class="field">
-              <label class="field__label" for="f-name">Name</label>
-              <input class="input" id="f-name" name="name" type="text" autocomplete="name" required data-validate aria-describedby="e-name">
-              <p class="field__error" id="e-name"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
+              <label class="field__label" for="m-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input class="input" id="m-name" name="name" type="text" autocomplete="name" required data-validate aria-describedby="e-m-name">
+              <p class="field__error" id="e-m-name"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
             </div>
             <div class="field">
-              <label class="field__label" for="f-company">Company or brand</label>
-              <input class="input" id="f-company" name="company" type="text" autocomplete="organization" required data-validate aria-describedby="e-company">
-              <p class="field__error" id="e-company"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
+              <label class="field__label" for="m-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input class="input" id="m-email" name="email" type="email" autocomplete="email" inputmode="email" required data-validate aria-describedby="e-m-email">
+              <p class="field__error" id="e-m-email"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
             </div>
             <div class="field">
-              <label class="field__label" for="f-email">Work email</label>
-              <input class="input" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required data-validate aria-describedby="e-email">
-              <p class="field__error" id="e-email"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
+              <label class="field__label" for="m-telegram">Telegram <i>(optional)</i></label>
+              <input class="input" id="m-telegram" name="telegram" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="@username" pattern="@?[A-Za-z0-9_]{5,32}" data-validate aria-describedby="e-m-telegram">
+              <p class="field__error" id="e-m-telegram"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
             </div>
             <div class="field">
-              <label class="field__label" for="f-country">Main target market</label>
-              <select class="input" id="f-country" name="country" required data-validate aria-describedby="e-country">
-                <option value="">Choose a market</option>
-                <optgroup label="Southeast Asia">
-                  <option>Cambodia</option><option>Indonesia</option><option>Malaysia</option><option>Myanmar</option>
-                  <option>Philippines</option><option>Singapore</option><option>Thailand</option><option>Vietnam</option>
-                </optgroup>
-                <optgroup label="South Asia">
-                  <option>Bangladesh</option><option>India</option><option>Nepal</option><option>Pakistan</option><option>Sri Lanka</option>
-                </optgroup>
-                <optgroup label="East Asia">
-                  <option>Hong Kong</option><option>Japan</option><option>South Korea</option><option>Taiwan</option>
-                </optgroup>
-                <optgroup label="Other">
-                  <option>Multiple APAC markets</option>
-                </optgroup>
+              <label class="field__label" for="m-subject">Subject <span class="req" aria-hidden="true">*</span></label>
+              <select class="input" id="m-subject" name="subject" required data-validate aria-describedby="e-m-subject">
+                <option value="">Select one</option>
+                <option value="licence">Licence details</option>
+                <option value="sales">Sales enquiry</option>
+                <option value="partnership">Partnership</option>
+                <option value="support">Technical support</option>
+                <option value="media">Media &amp; press</option>
+                <option value="other">Something else</option>
               </select>
-              <p class="field__error" id="e-country"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
-            </div>
-            <div class="field">
-              <label class="field__label" for="f-model">Model of interest</label>
-              <select class="input" id="f-model" name="model" required data-validate aria-describedby="e-model">
-                <option value="">Choose a model</option>
-                <option value="wl">White Label</option>
-                <option value="tk">Turnkey</option>
-                <option value="api">Game API &amp; Aggregation</option>
-                <option value="unsure">Not sure yet</option>
-              </select>
-              <p class="field__error" id="e-model"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
+              <p class="field__error" id="e-m-subject"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
             </div>
             <div class="field field--full">
-              <label class="field__label" for="f-budget">Monthly budget <i>(optional)</i></label>
-              <select class="input" id="f-budget" name="budget">
-                <option value="">Prefer not to say</option>
-                <option>Under US$10k</option>
-                <option>US$10k–50k</option>
-                <option>US$50k–150k</option>
-                <option>Over US$150k</option>
-              </select>
-            </div>
-            <div class="field field--full">
-              <label class="field__label" for="f-message">What should we prepare? <i>(optional)</i></label>
-              <textarea class="input" id="f-message" name="message" rows="5" maxlength="2000" placeholder="Target launch date, payment methods you need, providers you want, current platform…"></textarea>
+              <label class="field__label" for="m-message">Message <span class="req" aria-hidden="true">*</span></label>
+              <textarea class="input" id="m-message" name="message" rows="6" maxlength="2000" required data-validate aria-describedby="e-m-message"></textarea>
+              <p class="field__error" id="e-m-message"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
             </div>
             <div class="field field--full">
               <label class="check">
-                <input id="f-consent" name="consent" type="checkbox" value="yes" required data-validate aria-describedby="e-consent">
-                <span>I agree that Star Gaming Tech may contact me about this request, as described in the <a href="legal/privacy.html">privacy policy</a>.</span>
+                <input id="m-consent" name="consent" type="checkbox" value="yes" required data-validate aria-describedby="e-m-consent">
+                <span>I agree that Star Gaming Technology may contact me about this enquiry and I have read the <a href="legal/privacy.html">Privacy Policy</a>.</span>
               </label>
-              <p class="field__error" id="e-consent"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
+              <p class="field__error" id="e-m-consent"><svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-alert"/></svg><span></span></p>
             </div>
             <div class="hp" aria-hidden="true">
-              <label for="f-website">Website</label>
-              <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+              <label for="m-website">Website</label>
+              <input id="m-website" name="website" type="text" tabindex="-1" autocomplete="off">
             </div>
           </div>
 
           <div class="lead-form__foot">
             <button class="btn btn--primary btn--lg" type="submit">
-              <span data-label>Request a demo</span>
+              <span data-label>Send message</span>
               <span class="btn__spinner" aria-hidden="true"></span>
               <svg class="icon icon--arrow" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-arrow-right"/></svg>
             </button>
-            <p class="lead-form__note">We reply within <span data-slot="RESPONSE_SLA">one business hour</span>.</p>
+            <p class="lead-form__note"><span class="req" aria-hidden="true">*</span> Required. We reply within <span data-slot="RESPONSE_SLA">one business hour</span>.</p>
           </div>
         </form>
 
         <div class="sent" data-form-sent hidden>
           <p class="sent__ref">Reference <b data-ref>SGT-000000-XXXX</b></p>
-          <h2 class="sent__title" tabindex="-1">Request received<span data-first></span>.</h2>
-          <p class="sent__text">We've got your details and will reply by email within one business hour.</p>
-          <ol class="sent__steps">
-            <li><span>We check your markets against our licence and providers<small>Same business day</small></span></li>
-            <li><span>You get a calendar link for a 30-minute call<small>Pick any slot that suits you</small></span></li>
-            <li><span>We demo the back office and send a written recommendation<small>Within a day of the call</small></span></li>
-          </ol>
-          <button class="btn btn--secondary" type="button" data-again>Send another request</button>
+          <h2 class="sent__title" tabindex="-1">Message received<span data-first></span>.</h2>
+          <p class="sent__text">Thanks for writing. We'll reply by email within one business hour during working hours. Quote the reference above if you follow up.</p>
+          <button class="btn btn--secondary" type="button" data-again>Send another message</button>
         </div>
       </div>
-
-      <aside class="contact__aside" aria-labelledby="direct-title">
-        <div class="channels">
-          <h2 class="channels__label" id="direct-title">Talk to us directly</h2>
-          <a class="channel" href="mailto:info@stargamingtech.com">
-            <svg class="icon" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-mail"/></svg>
-            <span><span class="channel__name">Email</span><span class="channel__meta">info@stargamingtech.com</span></span>
-            <svg class="icon channel__go" aria-hidden="true"><use href="assets/img/icons/sprite.svg#i-arrow-right"/></svg>
-          </a>
-        </div>
-
-        <dl class="kv contact__facts">
-          <div><dt>Response</dt><dd data-slot="RESPONSE_SLA">Within 1 business hour</dd></div>
-          <div><dt>Hours</dt><dd>Mon–Sat · 09:00–21:00 GMT+8</dd></div>
-          <div><dt>Languages</dt><dd>English, Chinese, Thai, Vietnamese</dd></div>
-          <div><dt>Office</dt><dd data-slot="OFFICE_ADDRESS">[[OFFICE_ADDRESS]]</dd></div>
-        </dl>
-      </aside>
 
     </div>
   </section>
@@ -441,6 +420,7 @@
         <ul class="footer-nav__list" role="list">
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a href="demo.html">Book a demo</a></li>
         </ul>
       </div>
       <div>
