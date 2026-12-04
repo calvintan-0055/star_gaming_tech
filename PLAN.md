@@ -94,7 +94,7 @@ Bottom row: logo, short tagline, email, `© 2026 Star Gaming Tech`,
 
 | # | Section | Content | Component |
 |---|---|---|---|
-| 1 | **Hero** | Eyebrow: `White Label · Turnkey · Game API`. H1 (draft): "Launch your iGaming brand on a platform we built ourselves." Sub: 1–2 lines. CTAs: Book a demo / See the platform. Right side: animated back-office mock. | `hero`, `dash-mock` |
+| 1 | **Hero** | Eyebrow: `White Label · Turnkey · Game API`. H1: "Licensed. In-house. Built for Asia-Pacific." Sub: 1–2 lines. CTAs: Book a demo / See the platform. Right side: animated back-office mock. | `hero`, `dash-mock` |
 | 2 | **Trust bar** | 4 stats: `100% in-house` · `[[PROVIDER_COUNT]]+ providers` · `[[GAME_COUNT]]+ games` · `[[UPTIME]] uptime`. Count-up on scroll. | `stat-strip` |
 | 3 | **Three models** | 3 cards: White Label / Turnkey / Game API. Each: who it's for, time to launch, licence needed?, link. | `model-card` ×3 |
 | 4 | **Model picker** | "Not sure which fits?" 3 questions → recommended model + why. | `model-quiz` |
