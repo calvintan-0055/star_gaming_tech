@@ -1,7 +1,7 @@
 {
   "meta": {
     "sample": true,
-    "note": "Illustrative provider list with fictional studio names. Replace with the client's real provider list and logo permissions before launch (PLAN.md §7).",
+    "note": "Illustrative provider list with fictional studio names. Replace with the client's real provider list and logo permissions before launch (see README, Before launch).",
     "updated": "2026-12-03",
     "categories": [
       { "id": "live", "label": "Live Casino" },

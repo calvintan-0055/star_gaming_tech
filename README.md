@@ -1,7 +1,7 @@
 # Star Gaming Tech — website
 
 Static B2B marketing site for an iGaming platform provider. Pure HTML, CSS and
-vanilla JS: no framework, no build step, no CDN. Plan and decisions: [PLAN.md](PLAN.md).
+vanilla JS: no framework, no build step, no CDN.
 
 ## Run locally
 
@@ -34,6 +34,18 @@ python tools/sync-partials.py
 ```
 
 See [partials/README.md](partials/README.md) for the page skeleton and markers.
+
+## Before launch
+
+Placeholders still waiting on the client:
+
+- **Form endpoint:** `[[FORM_ENDPOINT]]` in `contact.html` and `demo.html`. Until
+  it is set, the forms run in demo mode (blocks launch).
+- **Figures:** `[[PROVIDER_COUNT]]`, `[[GAME_COUNT]]`, `[[UPTIME]]`,
+  `[[MITIGATION_CAPACITY]]`, `[[RESPONSE_SLA]]` across several pages (search for `[[`).
+- **Provider list:** `assets/data/providers.json` uses fictional studio names; swap
+  in the real list once logo permissions are confirmed.
+- **Domain:** stargamingtech.com DNS; served from the GitHub Pages default URL until then.
 
 ## Deploy
 

@@ -1,8 +1,8 @@
 /* ==========================================================================
    Star Gaming Tech — design tokens
-   Colour, type scale, grid and spacing values come from PLAN.md §5.
-   The PLAN tokens (--bg … --err) are fixed: change PLAN.md first, then here.
-   Tokens marked "derived" are helpers built from the PLAN palette.
+   Colour, type scale, grid and spacing values for the whole site.
+   The brand tokens (--bg … --err) are fixed: change them only on purpose.
+   Tokens marked "derived" are helpers built from the brand palette.
    ========================================================================== */
 
 /* Cascade order for every stylesheet on the site. */
@@ -44,7 +44,7 @@
     color-scheme: dark;
     interpolate-size: allow-keywords;
 
-    /* ---- Colour: PLAN.md §5 (exact) ---------------------------------- */
+    /* ---- Colour: brand palette (exact) ------------------------------- */
     /* Navy ladder (Pass 3): each step is ~1.1x the luminance of the one below,
        wide enough that alternating sections read as separate planes.
        Contrast of --text / --text-2 / --accent-2 on each step noted inline. */
@@ -81,7 +81,7 @@
     --accent-line: rgba(255, 200, 61, .55);     /* gold hover hairline */
     --accent-2-line: rgba(91, 140, 255, .60);   /* blue hover hairline, connectors */
 
-    /* ---- Lighting (CLAUDE.md §3: controlled, never page-wide) -------- */
+    /* ---- Lighting (controlled, never page-wide) ---------------------- */
     /* Specular: a 1px top-edge highlight on framed objects. */
     --specular: inset 0 1px 0 rgba(255, 255, 255, .12);
     /* Hover glows: tight, interactive components only. */
@@ -156,7 +156,7 @@
        1200 / 900 / 600 → use max-width: 1199px / 899px / 599px */
 
     /* ---- Shape ------------------------------------------------------- */
-    /* CLAUDE.md §2 overrides PLAN's 12px card radius: sharp architectural corners.
+    /* Sharp architectural corners rather than soft rounded cards.
        No shadow tokens on purpose: depth comes from 1px lines and surface shifts. */
     --radius: 4px;                 /* framed objects, inputs */
     --radius-sm: 2px;              /* buttons, small controls */

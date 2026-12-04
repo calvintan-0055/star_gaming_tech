@@ -6,7 +6,7 @@
    - States: idle → loading (button spinner, fields locked) → success panel
      with a reference, or an error alert that keeps everything typed.
    - Endpoint comes from data-endpoint. While it is still the [[FORM_ENDPOINT]]
-     placeholder (PLAN.md §7) the form runs in demo mode: it simulates a send.
+     placeholder (see README, Before launch) the form runs in demo mode: it simulates a send.
      Add ?demo=error to the URL to preview the error state.
    - ?model=wl|tk|api preselects "Model of interest" (links from the picker);
      ?subject=licence|sales|... preselects "Subject" on the message form.

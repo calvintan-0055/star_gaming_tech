@@ -1,6 +1,6 @@
 /* ==========================================================================
    Star Gaming Tech — components
-   Art direction (CLAUDE.md §2–3): architectural hairline grid. Sharp 2–4px
+   Art direction: architectural hairline grid. Sharp 2–4px
    corners, 1px structural lines instead of floating boxes, mono telemetry for
    labels and numbers. No shadows, glows, blur, tinted icon badges or hover
    bounces. Gold only for primary CTAs, active states and 1px orbit line art.
@@ -2438,7 +2438,7 @@
   }
 
   /* ======================================================================
-     PASS 3 — LIGHTING, ACCENTS & STATUS (CLAUDE.md §3: controlled only)
+     PASS 3 — LIGHTING, ACCENTS & STATUS (controlled only)
      Specular 1px top edges on framed objects, emerald status, blue row
      hovers, and one tight focal spotlight per centerpiece visual.
      ====================================================================== */

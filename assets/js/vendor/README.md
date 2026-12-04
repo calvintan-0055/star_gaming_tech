@@ -1,7 +1,7 @@
 # Vendored libraries
 
 Self-hosted copies of third-party browser builds. Nothing here loads from a CDN at
-runtime (CLAUDE.md §1, §5). Don't edit these files by hand: to upgrade, download the
+runtime. Don't edit these files by hand: to upgrade, download the
 new pinned version over the old file and update the table below.
 
 | File | Package | Version | Source | SHA-256 |

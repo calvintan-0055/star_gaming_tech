@@ -18,3 +18,7 @@ _site/
 
 # Playwright MCP session logs and snapshots
 .playwright-mcp/
+
+# Internal planning notes and agent instructions (kept local only)
+PLAN.md
+CLAUDE.md
