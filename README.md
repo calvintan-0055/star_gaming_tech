@@ -37,6 +37,8 @@ See [partials/README.md](partials/README.md) for the page skeleton and markers.
 
 ## Deploy
 
-Pushing to `main` runs `.github/workflows/pages.yml`: it checks the partials are
-in sync, drops dev-only files, and publishes to GitHub Pages. In the repo settings,
-set Pages → Source to "GitHub Actions".
+Pushing to `site-v1` runs `.github/workflows/pages.yml`: it checks the partials are
+in sync, drops dev-only files, rebases `404.html`'s root-absolute paths onto the
+Pages base path, and publishes to GitHub Pages. Pull requests into `site-v1` run the
+same checks without deploying. In the repo settings, set Pages → Source to
+"GitHub Actions".
