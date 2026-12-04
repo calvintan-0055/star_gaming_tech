@@ -621,7 +621,9 @@
      CONTACT (contact.html) — sticky split: commitments 4 · form 7
      ====================================================================== */
   .req { margin-left: 2px; color: var(--text); }
-  .lead-form__note .req { margin: 0 2px 0 0; }
+  /* Required/reply note under the consent text: indented past the 20px box */
+  .check__note { margin: 0 0 0 calc(20px + var(--space-3)); font-size: var(--fs-14); line-height: 1.5; color: var(--text-2); }
+  .check__note .req { margin: 0 2px 0 0; }
   .msg-note { padding-block: var(--space-5) var(--space-6); border-top: 1px solid var(--line-strong); }
   .msg-note + .msg-note { border-top-color: var(--line); }
   .msg-note__title { font: 600 var(--fs-20) / 1.25 var(--font-display); letter-spacing: -.01em; color: var(--text); }
