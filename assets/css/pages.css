@@ -418,7 +418,7 @@
   /* ======================================================================
      BATCH 4 — shared bits
      ====================================================================== */
-  /* Client placeholder ([[LICENCE]] etc.): visible, mono, dashed underline */
+  /* Client placeholder ([[GOVERNING_LAW]] etc.): visible, mono, dashed underline */
   .ph {
     font-family: var(--font-mono);
     font-size: .92em;
@@ -516,7 +516,6 @@
     cursor: pointer;
   }
   .tl__year { height: 20px; font: 500 var(--fs-12) / 20px var(--font-mono); letter-spacing: .08em; font-variant-numeric: tabular-nums; color: var(--text); }
-  .tl__year--ph { color: var(--text-2); text-decoration: underline dashed var(--line-hover); text-underline-offset: 4px; }
   .tl__dot {
     width: 11px;
     height: 11px;

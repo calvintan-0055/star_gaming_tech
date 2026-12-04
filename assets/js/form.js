@@ -34,7 +34,6 @@
     name: { valueMissing: 'Enter your name.' },
     company: { valueMissing: 'Enter your company or brand name.' },
     email: { valueMissing: 'Enter your email address.', typeMismatch: 'Enter an email like name@company.com.' },
-    telegram: { patternMismatch: 'Enter a Telegram username like @yourname: 5–32 letters, numbers or underscores.' },
     country: { valueMissing: 'Choose your main target market.' },
     model: { valueMissing: 'Choose a model, or "Not sure yet".' },
     subject: { valueMissing: 'Choose a subject.' },
